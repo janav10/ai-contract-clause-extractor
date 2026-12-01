@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clausex"
+version = "1.0.0"
+description = "AI contract clause extraction and review on the CUAD dataset"
+requires-python = ">=3.10"
+
+[project.scripts]
+clausex = "clausex.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
