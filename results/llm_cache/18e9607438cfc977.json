@@ -1,0 +1,62 @@
+{
+ "title": "SEASPINEHOLDINGSCORP_10_10_2018-EX-10.1-SUPPLY AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "12.3. Governing Law. This Agreement shall be construed and enforced in accordance with the laws of the State of New Jersey."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Neither party shall assign their respective rights under this Agreement without the prior written consent of the other party.",
+   "Notwithstanding the foregoing, no such consent shall be required for either party to assign this Agreement (i) to an Affiliate provided the party to this Agreement continues to be liable for all obligations hereunder, or (ii) in connection with a merger or sale of all or substantially all of the assets of such party to which this Agreement relates, provided in the case of (ii) the successor or assignee assumes all liabilities hereunder."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "NOTWITHSTANDING THE FOREGOING, NOTHING IN THIS SECTION IS INTENDED TO LIMIT OR RESTRICT THE DAMAGES AVAILABLE FOR BREACHES OF SECTION 3.1 (GRANT OF RIGHTS), SECTION 5 (CONFIDENTIALITY PROVISIONS), OR SECTIONS 8.1 AND 8.2 (OWNERSHIP AND LICENSE)."
+  ]
+ },
+ "Non-Compete": {
+  "present": true,
+  "quotes": [
+   "(e) Non-Compete. The Settlement Agreement and Mutual Release between *** and *** does not contain a covenant-non-compete applicable to *** and, to the best of PcoMed's current knowledge, *** is not subject to any covenant-non-compete that would prevent is employment with PcoMed."
+  ]
+ },
+ "Exclusivity": {
+  "present": true,
+  "quotes": [
+   "3.1. Grant of Exclusive Rights. Subject to the terms and conditions of this Agreement, PcoMed hereby grants to Integra and its Affiliates a sole and exclusive worldwide right to sell and commercialize Integra Products treated by PcoMed, with the PcoMed Surface Modification Technology (the \"Right\") for use in the Field in the Territory, including the right to conduct research and development in support of any of the foregoing.",
+   "Neither PcoMed nor its Affiliates shall sell or offer for sale, or grant rights under the PcoMed Surface Modification Technology to any Third Party in the Field in the Territory for products that utilize or embody the PcoMed Surface Modification Technology.",
+   "Integra (i) shall not apply or have applied any other coating to any Integra Products treated with the PcoMed Surface Modification Technology, unless that coating is for the sole purpose of identification or sterilization and (ii) shall not process the PcoMed Surface Modification Technology in any way that will adversely affect its integrity or performance."
+  ]
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "4.1. Initial Term. The initial term of this Agreement (the \"Initial Term\") shall commence on the Effective Date and shall end on the date that payment is due for Minimum Payment Period 7, pursuant to Section 2.4 hereof and as set forth in Attachment B hereof, unless earlier terminated as provided herein.",
+   "4.2. Right to Renew. Thereafter, this Agreement may be renewed for such periods of time and under such terms and conditions as are mutually agreed to in writing and pursuant to Section 12.7."
+  ]
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "Such records and documentation will be available for inspection during such period by an independent certified public accountant selected by PcoMed and reasonably acceptable to Integra, solely for the purpose of verifying the payments made by Integra under this Agreement.",
+   "Such inspections shall be made no more than once each calendar year during ordinary business hours and on reasonable prior notice and shall be at PcoMed's sole cost and expense."
+  ]
+ }
+}

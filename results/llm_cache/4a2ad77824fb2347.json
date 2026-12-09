@@ -1,0 +1,52 @@
+{
+ "title": "HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement and its application and interpretation will be governed exclusively by its terms and the laws of the State of Nevada (USA), and excluding any conflicts of law provisions which would require the application of any law other than Nevada."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "The rights and obligations provided by this Agreement shall not be assignable by any Party."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "The Parties may terminate its performance of related obligations under this Agreement within thirty (30) days of receipt by the Party of written termination notice."
+  ]
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "HPIL ET shall indemnify, defend, and hold harmless GINARES from, against and with respect to any claim, liability, obligations, loss, damage, assessment, judgment, cost and expense (including, without limitation, reasonable attorneys' and accountants' fees and costs and expenses reasonably incurred in investigating, preparing, defending against or prosecuting any litigation or claim, action, suit, proceeding or demand) or any kind or character (collectively, \"Losses\") arising out of or in any manner, incident, relating or attributable to: any inaccuracy in any representation or breach of warranty of GINARES contained in this Agreement and (ii) any failure by HPIL ET to perform or observe, or to have performed or observed in full any covenant, agreement or condition to be performed or observed by HPIL ET under this Agreement or any of the other agreements or instruments executed and delivered by HPIL ET on the Closing Date.",
+   "GINARES shall indemnify, defend, and hold harmless HPIL ET from, against and with respect to any claim, liability, obligations, loss, damage, assessment, judgment, cost and expense (including, without limitation, reasonable attorneys' and accountants' fees and costs and expenses reasonably incurred in investigating, preparing, defending against or prosecuting any litigation or claim, action, suit, proceeding or demand) or any kind or character (collectively, \"Losses\") arising out of or in any manner, incident, relating or attributable to: any inaccuracy in any representation or breach of warranty of HPIL ET contained in this Agreement and (ii) any failure by GINARES to perform or observe, or to have performed or observed, in full any covenant, agreement or condition to be performed or observed by GINARES under this Agreement or any of the other agreements or instruments executed and delivered by GINARES on the Closing Date."
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

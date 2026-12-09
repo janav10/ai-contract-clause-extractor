@@ -1,0 +1,57 @@
+{
+ "title": "WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall be governed by and construed in accordance with the laws of the State of California exclusive of its conflict of laws principles."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Neither party may assign or otherwise transfer its rights and/or obligations under this Agreement without the prior written consent of the other party.",
+   "Customer agrees that, except as expressly set forth in this Section and in Section 11, it will not rent, lease, sublicense, re-sell, time-share or otherwise assign to any third party this Agreement or any of Customer's rights or licenses to access the Software or the eGain System, nor shall Customer use, or authorize others to use, the Software, Hosting Services or the eGain System to operate a service bureau."
+  ]
+ },
+ "Change Of Control": {
+  "present": true,
+  "quotes": [
+   "Notwithstanding the foregoing, no consent shall be required for an assignment of this Agreement made pursuant to a merger, consolidation, or the acquisition of all or substantially all of the business and assets of a party."
+  ]
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "eGain's entire liability under this Agreement for any damages from any cause whatsoever, regardless of form or action, whether in contract, negligence or otherwise, shall in no event exceed an amount equal to the price paid for the Services out of which the claim arose."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "EXCLUDING LIABILITY FOR INFRINGEMENT CLAIMS AS DISCUSSED IN SECTION 9 OF THIS AGREEMENT, IN NO EVENT SHALL eGAIN BE LIABLE TO CUSTOMER FOR CONSEQUENTIAL, EXEMPLARY, INDIRECT, SPECIAL OR INCIDENTAL DAMAGES (INCLUDING, WITHOUT LIMITATION, LOST PROFITS), OR BE LIABLE TO ANY THIRD PARTY FOR ANY DAMAGES WHATSOEVER, EVEN IF eGAIN HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+   "Subject to the limitations set forth in this Section 9, eGain will defend any third-party suit or action against Customer to the extent such suit or action is based on a claim that the Software or the eGain System infringes any valid United States patent, copyright, trade secret or other proprietary right, and eGain will pay those damages and costs finally awarded against Customer in any monetary settlement of such suit or action which are specifically attributable to such claim."
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall continue in effect from the Effective Date for a one (1) year period, unless earlier terminated as set forth below, and thereafter shall renew automatically for successive one (1) year periods unless either party gives the other party at least thirty (30) days prior written notice of its intent not to renew the Agreement."
+  ]
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

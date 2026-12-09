@@ -1,0 +1,51 @@
+{
+ "title": "NOVOINTEGRATEDSCIENCES,INC_12_23_2019-EX-10.1-JOINT VENTURE AGREEMENT",
+ "Governing Law": {
+  "present": false,
+  "quotes": []
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "During the term of this agreement NVOS shall have the right to assign, transfer or sell all or part of its interest in the agreement upon the terms and conditions herein, subject only to prior written notice to HGF.",
+   "During the term of this agreement HGF shall have the right, upon written approval of NVOS, to assign, transfer or sell all or part of their interest in this agreement."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "The Parties agree to mutually defend, indemnify and save one another harmless from and against any claims, demands, actions, losses, damages, costs, charges, liabilities and any expenses, including legal fees of whatever kind arising out of or in connection with each parties' activities conducted pursuant to this Agreement."
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "The initial term of this Agreement shall, unless sooner terminated by consent of all parties, expires in five (5) years from the date of Effective Date. NVOS and HGF may renew the Agreement within two (2) years of the expiry of the initial term upon mutual understanding.",
+   "It is understood that a subsequent renewal of a five (5) year term will be negotiated in good faith and shall carry terms very close to the original Agreement."
+  ]
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

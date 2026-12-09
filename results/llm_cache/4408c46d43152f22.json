@@ -1,0 +1,45 @@
+{
+ "title": "GALERATHERAPEUTICS,INC_02_14_2020-EX-99.A-JOINT FILING AGREEMENT",
+ "Governing Law": {
+  "present": false,
+  "quotes": []
+ },
+ "Anti-Assignment": {
+  "present": false,
+  "quotes": []
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall remain in full force and effect until revoked by any party hereto in a signed writing provided to each other party hereto, and then only with respect to such revoking party."
+  ]
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

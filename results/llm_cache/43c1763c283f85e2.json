@@ -1,0 +1,47 @@
+{
+ "title": "MSCIINC_02_28_2008-EX-10.10-",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall be construed in accordance with and governed by the substantive internal laws of the State of New York."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": false,
+  "quotes": []
+ },
+ "Change Of Control": {
+  "present": true,
+  "quotes": [
+   "\"Trigger Date\" means the date upon which Morgan Stanley shall cease to own more than 50% of the issued and outstanding shares of MSCI common stock."
+  ]
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "title": "N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement will be governed by and construed in accordance with the laws of the State of New York"
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Neither party may assign this Agreement, in whole or in part, without the other party's written consent (which will not be unreasonably withheld), except that no such consent will be required in connection with (i) a merger, reorganization or sale of all, or substantially all, of such party's assets or (ii) either party's assignment and/or delegation of its rights and responsibilities hereunder to a wholly-owned subsidiary or joint venture in which such party holds a controlling interest.",
+   "Any attempt to assign this Agreement other than as permitted above will be null and void."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "THE LIABILITY OF EXCITE FOR DAMAGES OR ALLEGED DAMAGES HEREUNDER, WHETHER IN CONTRACT, TORT OR ANY OTHER LEGAL THEORY, IS LIMITED TO, AND WILL NOT EXCEED, THE AMOUNTS ACTUALLY PAID BY SPONSOR TO EXCITE HEREUNDER."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "Sponsor will indemnify, defend and hold harmless Excite, its affiliates, officers, directors, employees, consultants and agents from any and all third party claims, liability, damages and/or costs (including, but not limited to, attorneys fees) arising from:",
+   "Any claim that the Content infringes or violates any third party's copyright, patent, trade secret, trademark, right of publicity or right of privacy or contains any defamatory content.",
+   "EXCEPT UNDER SECTION 13(c) and (d), IN NO EVENT WILL EITHER PARTY BE LIABLE TO THE OTHER FOR ANY SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES, WHETHER BASED ON BREACH OF CONTRACT, TORT (INCLUDING NEGLIGENCE) OR OTHERWISE, WHETHER OR NOT THAT PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE."
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": true,
+  "quotes": [
+   "Sponsor will be the exclusive retail music store sponsor of the Excite Site and the Excite Broadcast Pages.",
+   "Excite will not permit the display of advertising banners, promotional buttons, promotional links or other promotional materials for any retail sale of Music Products on the Excite Site, except those Music Products offered by Sponsor, nor advertising by any other Retail Music Store.",
+   "In no event will Excite enter into arrangements to make available opportunities to purchase Music Products from parties other than Sponsor that would prevent Sponsor from being the exclusive source of such Music Products on the Excite Site once the Music Products become available through Sponsor."
+  ]
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "Excite will offer Sponsor the right of first refusal to negotiate with Excite for renewal of this sponsorship.",
+   "Commencing not later than [****] prior to the expiration of the term of the Agreement, Excite will negotiate with Sponsor in good faith with respect to the terms and conditions under which this Agreement would be renewed."
+  ]
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "Sponsor will maintain accurate records with respect to the calculation of all payments due under this Agreement.",
+   "Excite may, upon no less than thirty (30) days prior written notice to Sponsor, cause an independent Certified Public Accountant to inspect the records of Sponsor reasonably related to the calculation of such payments during Sponsor's normal business hours."
+  ]
+ }
+}

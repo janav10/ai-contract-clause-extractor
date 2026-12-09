@@ -1,0 +1,53 @@
+{
+ "title": "PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement1",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall be interpreted, construed and enforced in all respects in accordance with the laws of the State of Illinois, except with regards to its rules regarding choice of law.",
+   "Each party irrevocably consents to the jurisdiction of the courts of the State of Illinois and the federal courts situated in the State of Illinois, in connection with any action to enforce the provisions of this Agreement, to recover damages or other relief for breach or default under this Agreement, or otherwise arising under or by reason of this Agreement."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "This Agreement or any rights or obligations granted hereunder may not be assigned by ABW without the prior written consent of PCQ."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "Notice expressing a desire to terminate this Agreement will be sent by certified mail to the address indicated above.  Said termination will be effective as of the last day of the month in which this anniversary occurs."
+  ]
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "LIABILITY UNDER THIS AGREEMENT FROM ANY AND ALL CAUSES, INCLUDING, BUT NOT LIMITED TO, PROGRAM MALFUNCTION OR OPERATIONAL NEGLIGENCE, SHALL BE LIMITED TO GENERAL MONEY DAMAGES IN AN AMOUNT NOT TO EXCEED THE TOTAL CHARGES PAID BY ABW FOR THE SERVICES DURING THE MOST RECENT TWELVE (12) MONTHS OF THE AGREEMENT.",
+   "SUCH LIMITATION SHALL BE THE EXTENT OF PCQ OR ABW'S LIABILITY REGARDLESS OF THE FORM IN WHICH ANY LEGAL OR EQUITABLE ACTION MAY BE BROUGHT AGAINST PCQ OR ABW, AND THE FOREGOING SHALL CONSTITUTE PCQ'S OR ABW'S SOLE REMEDY."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

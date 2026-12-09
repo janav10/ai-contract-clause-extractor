@@ -1,0 +1,52 @@
+{
+ "title": "HERTZGLOBALHOLDINGS,INC_07_07_2016-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement and all disputes or controversies arising out of or relating to this Agreement or the transactions contemplated hereby shall be governed by, and construed in accordance with, the internal laws of the State of New York, without regard to the laws of any other jurisdiction that might be applied because of the conflicts of laws principles of the State of New York."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "12.2 Assignment. HERC may not assign, transfer, sublicense or delegate any of its rights hereunder or delegate its obligations hereunder without the prior written consent of HSI, and any such purported assignment, transfer, sublicense or delegation, in the absence of such consent, shall be void and without effect."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "5.2 Indemnification of HERC related to use of HERTZ trademark during the Interim Period. HSI shall defend, indemnify and hold HERC harmless against any and all claims, suits, actions or other proceedings whatsoever brought against HERC based on third-party claims of trademark infringement in connection with HERC'S use of the HSI (HERTZ) Foreign ERB Trademarks, the HSI (HERTZ) US ERB Trademarks, the HERC (HERTZ) US ERB Trademarks and the Other Intellectual Property to the extent such claims, suits, actions or other proceedings are based upon use of the HERTZ element comprising a HSI (HERTZ) Foreign ERB Trademark, HSI (HERTZ) US ERB Trademark, HERC (HERTZ) US ERB Trademark or Other Intellectual Property during the Interim Period only and from claims of third parties against HERC or any of its affiliates stemming from HERTZ's use of the HERTZ trademarks.",
+   "5.3 Indemnification of THC and HSI. Except as provided in Section 5.2, HERC shall defend, indemnify and hold THC, HSI, and their affiliates, and each of their officers, directors, agents, and employees harmless from and against all costs, expenses, taxes (including interest and penalties, and determined without regard to the tax attributes of any indemnitee) and losses (including reasonable attorney fees and costs) incurred from claims of third parties (including any taxing authority) against either THC, HSI or any of their affiliates stemming from any of the activities contemplated under this Agreement or the Trademark, Trade Name, Domain and Related Rights License Agreement and HERC's use of the HERC trademarks, including without limitation any transfers of rights and actions which relate in any way to the manufacture, distribution, sale or performance or promotion of the Foreign and US Licensed Products and Services (as defined in the Trademark, Trade Name, Domain and Related Rights License Agreement)."
+  ]
+ },
+ "Non-Compete": {
+  "present": true,
+  "quotes": [
+   "During the Interim Period, neither HERC nor any of its affiliates or subsidiaries shall, directly or indirectly, engage in the business of renting or leasing cars, crossovers or light trucks (including sport utility vehicles and light commercial vehicles) in [any country in which THC or any of its affiliates or subsidiaries rents or leases cars, crossovers or light trucks (including sport utility vehicles and light commercial vehicles) as of the date of this Agreement] without THC's prior written consent, except to the extent materially consistent in type and scope with HERC's operations immediately prior to the date of this IPA."
+  ]
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

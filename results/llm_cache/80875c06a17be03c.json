@@ -1,0 +1,51 @@
+{
+ "title": "LOOKSMARTLTD_07_20_2012-EX-99.(D)(I)-SPONSORSHIP AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall be governed by and construed in accordance with, the laws of the  State of New York applicable to contracts executed in and to be performed in that State.",
+   "All actions arising out of or relating to this Agreement  shall be heard and determined exclusively in any New York state or federal court sitting in the Borough of Manhattan of The City of New York."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "This Agreement may not be assigned by any party or by operation of law or otherwise without the prior written consent  of each of the other parties. Any attempted assignment in violation of this Section shall be null and void.",
+   "During the Pre-Acceptance Period, no Sponsor shall transfer any portion of the Commitment or any interest in  Purchaser (\"Unit\") other than to any investment fund affiliated with such Sponsor;"
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "To the fullest extent permitted by law, each Sponsor shall indemnify, defend and hold harmless each other Sponsor  and any of its affiliates or any direct or indirect partner, member, shareholder, employee, director, officer or agent of such Sponsor or any of its affiliates from and against any and all losses, liabilities, damages, claims, judgments, awards, settlements, demands, offsets, and expenses (including interest, penalties, court costs, arbitration costs and fees, witness fees and reasonable fees and expenses of outside attorneys, investigators, expert witnesses, accountants and other professionals) arising out of or relating to any material breach or inaccuracy of the representations, warranties or covenants of such Sponsor contained herein."
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

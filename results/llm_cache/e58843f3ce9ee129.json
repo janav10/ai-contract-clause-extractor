@@ -1,0 +1,63 @@
+{
+ "title": "HALITRON,INC_03_01_2005-EX-10.15-SPONSORSHIP AND DEVELOPMENT AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement will be deemed entered into in Arizona and will be governed by and interpreted in accordance with the internal substantive laws of the State of Arizona without reference to conflicts of law provisions.",
+   "This Agreement shall be governed by the laws of the State of Arizona applicable to agreements fully executed and performed therein."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "This Agreement may be assigned by Smith and TDA with the other party's prior written approval.",
+   "Except with Smith's prior written approval, this Agreement may not be assigned by TDA: (i) in connection with a merger, a sale of all or substantially all of the assets of TDA or other similar corporate reorganization, or the sale of substantially all of TDA's rights to all of its Golf Instruction Related Products; or (ii) to an affiliated, parent, subsidiary, related company (or in the case of the production of Advertising Materials to an advertising agency representing TDA) so as to effectuate the intent of this Agreement and the subject matter hereof, although TDA will continue to be liable for all financial obligations hereunder."
+  ]
+ },
+ "Change Of Control": {
+  "present": true,
+  "quotes": [
+   "Except with Smith's prior written approval, this Agreement may not be assigned by TDA: (i) in connection with a merger, a sale of all or substantially all of the assets of TDA or other similar corporate reorganization, or the sale of substantially all of TDA's rights to all of its Golf Instruction Related Products; or (ii) to an affiliated, parent, subsidiary, related company (or in the case of the production of Advertising Materials to an advertising agency representing TDA) so as to effectuate the intent of this Agreement and the subject matter hereof, although TDA will continue to be liable for all financial obligations hereunder."
+  ]
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "In no event (including, but not limited to, Smith's default hereunder) shall Smith be liable to TDA (or any entity claiming through TDA) for any amount in excess of the amounts actually received by Smith hereunder, excluding the reimbursement of expenses.",
+   "Under no circumstances will Smith be liable to TDA or any other entity for any special, consequential, indirect, exemplary and/or punitive damages, or for loss of good will or business profits."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "TDA shall indemnify and hold harmless Smith, Smith's agent, and Smith's heirs, executors and legal representatives from and against any and all damages, costs, judgments, penalties and expenses of any kind (including reasonable legal fees and disbursements) which may be obtained against, imposed upon or suffered by any of them as a result of (a) any claims or representations made by Smith in any Advertising Materials produced or used by TDA hereunder, (b) TDA's default, breach, negligence, errors and/or misconduct hereunder, and/or (c) any claim arising from any third party's use or association with TDA;s products.",
+   "TDA agrees to protect, indemnify and save harmless Smith and Smith's agents, or either of them, from and against any and all expenses, damages, claims, suits, actions, judgments and costs whatsoever, arising out of, or in any way connected with, any advertising material furnished by, or on behalf of, TDA."
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": true,
+  "quotes": [
+   "During the Term (the \"Exclusivity Period\"), Smith hereby represents, warrants and agrees that he will not: (i) render any services in commercials or advertisements on behalf of any computer game or videogame sports software product or service, or (ii) authorize the use of Smith's Likeness in connection with any computer game or videogame golf instruction related sports software product or service.",
+   "the exclusive right to use and reuse the results and proceeds of the in connection with TDA's Golf Instruction Related Products"
+  ]
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "Smith shall have the right to engage an independent accounting firm to examine the Licensee's sales information and all other books and records necessary to establish the accuracy and timeliness of the royalty statements required hereunder.",
+   "All books of account and records of Licensee covering all transactions relating to the Licensee shall be retained by the Licensee until at least two (2) years after the expiration or termination of the Term for possible inspection by Smith."
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "title": "AFSALABANCORPINC_08_01_1996-EX-1.1-AGENCY AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "SECTION 17. Construction. This Agreement shall be construed in accordance with the laws of the District of Columbia."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": false,
+  "quotes": []
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "Capital Resources may terminate this Agreement by giving the notice indicated below in this Section at any time after this Agreement becomes effective as follows:",
+   "(b) If any of the conditions specified in Section 8 shall not have been fulfilled when and as required by this Agreement, or by the Closing Date, or waived in writing by Capital Resources, this Agreement and all of Capital Resources obligations hereunder may be canceled by Capital Resources by notifying the Association of such cancellation in writing or by telegram at any time at or prior to the Closing Date, and, any such cancellation shall be without Liability of any party to any other party except as otherwise provided in Sections 2, 7, 9 and 10 hereof."
+  ]
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "It is expressly agreed that Capital Resources shall not be liable for any loss, liability, claim, damage or expense or be required to contribute any amount which in the aggregate exceeds the amount paid (excluding reimbursable expenses) to Capital Resources under this Agreement."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "The obligations of the Company and the Association under this Section 10 and under Section 9 shall be in addition to any liability which the Company and the Association may otherwise have.",
+   "The Company and the Association jointly and severally agree to indemnify and hold harmless Capital Resources, its officers, directors, agents and employees and each person, if any, who controls or is under common control with Capital Resources within the meaning of Section 15 of the 1933 Act or Section 20(a) of the 1934 Act, against any and all loss, liability, claim, damage or expense whatsoever (including but not limited to settlement expenses), joint or several,"
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "In the event the Subscription and Public Offerings are extended beyond the End Date, the Company, the Association and Capital Resources may mutually agree to renew this Agreement under mutually acceptable terms."
+  ]
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

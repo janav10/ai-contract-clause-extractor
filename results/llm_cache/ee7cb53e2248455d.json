@@ -1,0 +1,51 @@
+{
+ "title": "WASTE2ENERGYHOLDINGS,INC_06_03_2010-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement is governed by English law."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": false,
+  "quotes": []
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "Each Party shall indemnify and keep indemnified the other Party against all costs, claims, losses, expenses and damages incurred by the other Party as a result of any breach of the provisions set out in this Clause 10 or arising directly or indirectly out of any infringement by that Party of the other Party's Intellectual Property Rights.",
+   "Each Party agrees to indemnify, hold and save harmless the other Party, and defend at its own expense, from and against all suits, claims, demands and liability of any nature and kind, including their cost and expenses, arising from:"
+  ]
+ },
+ "Non-Compete": {
+  "present": true,
+  "quotes": [
+   "W2E agrees not to engage in business dealings, discussions, or otherwise work directly with any third parties introduced to W2E through SHBV, or to exploit any pre-existing relationship of SHBV with any third party that has been represented to W2E by SHBV, without the prior consent and/or direct participation of SHBV.",
+   "SHBV agrees not to engage in business dealings, discussions, or otherwise work directly with any third parties introduced to SHBV through W2E, or to exploit any pre-existing relationship of W2E with any third party that has been represented to SHBV by W2E, without the prior consent and/or direct participation of W2E."
+  ]
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

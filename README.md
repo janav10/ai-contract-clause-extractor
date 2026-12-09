@@ -55,9 +55,24 @@ The risk rules live in [`src/clausex/config.py`](src/clausex/config.py) and are 
 
 ### LLM extractor
 
-Run it with your own API key (see below), then `python -m clausex.cli compare` builds a side-by-side table in `results/comparison.csv`.
+                    clause  baseline_f1  baseline_location  llm_anthropic_f1  llm_anthropic_location
+              Governing Law        0.988              0.976             0.988                   1.000
+            Anti-Assignment        0.958              0.971             0.958                   0.986
+          Change Of Control        0.667              0.929             0.836                   0.913
+Termination For Convenience        0.712              1.000             0.747                   1.000
+           Cap On Liability        0.953              0.976             0.753                   1.000
+         Uncapped Liability        0.562              1.000             0.272                   1.000
+                Non-Compete        0.809              1.000             0.778                   0.905
+                Exclusivity        0.807              0.913             0.904                   0.970
+               Renewal Term        0.814              1.000             0.781                   0.960
+               Audit Rights        0.909              0.971             0.900                   0.944
+        ALL CLAUSES (micro)        0.873              0.974             0.821                   0.975
 
-<!-- After running the LLM, paste its evaluation table here. -->
+![LLM F1](docs/images/f1_llm_anthropic.png)
+
+The LLM beat the baseline on a few clauses, most clearly Change of Control, where its score rose from 0.667 to 0.836. It did worse on Uncapped Liability, dropping from 0.562 to 0.272, though it still found the right passage every time (location score of 1.000).
+
+Overall, the baseline is still ahead (0.873 vs. 0.821), but both methods are about equal at finding where clauses are (0.974 vs. 0.975).
 
 ## How it works
 

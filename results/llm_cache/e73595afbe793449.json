@@ -1,0 +1,66 @@
+{
+ "title": "WestPharmaceuticalServicesInc_20200116_8-K_EX-10.1_11947529_EX-10.1_Supply Agreement",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall be governed and construed in accordance with the law set forth in the ExxonMobil Selling Affiliate's general terms and conditions, as applicable.",
+   "The parties' rights and obligations hereunder shall be construed and enforced under the laws of the State of Texas, U.S.A., without regard to conflict of laws principles.",
+   "This Agreement shall be governed by Singapore law, without regard to its conflict of laws principles."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall not be assigned in whole or in part by Buyer or Seller without the written consent of the other party and any attempted assignment without such consent shall be void and of no effect, except that Seller may assign all of its rights and obligations hereunder to any entity of which Exxon Mobil Corporation owns, directly or indirectly, at least fifty percent (50%) of the shares or other indicia of equity having the right to elect such entity's board of directors or other governing body.",
+   "This Agreement shall not be assigned, in whole or in part, by either party without the prior consent of the other party, but shall be binding upon and shall inure to the benefit of the legal successors of the respective parties hereto; except that Seller may assign this Agreement, in whole or in part, to any affiliate.",
+   "Neither party may assign this Agreement without the written consent of the other party save in the case where such assignment is to an EM Affiliate and prior written notice has been given to the Buyer."
+  ]
+ },
+ "Change Of Control": {
+  "present": true,
+  "quotes": [
+   "To the extent permitted by law, in the event that a party becomes aware that it will or may undergo a Change of Control (\"Affected Party\") within the following three (3) Months, the Affected Party will notify the other party without delay after it becomes so aware.",
+   "then the other party may (but is not obliged to) terminate this Agreement forthwith upon notice to the Affected Party.",
+   "Notwithstanding anything to the contrary in Attachments A, G or H, in connection with any Change in Circumstances (as defined below), and without limiting Seller's/ExxonMobil Selling Affiliate's other rights under this Agreement or applicable law, Seller/ExxonMobil Selling Affiliates shall have the right: (i) only if required to enable Seller/ExxonMobil Selling Affiliate to comply with applicable laws and regulations, to terminate this Agreement and accelerate all amounts due from Buyer hereunder, making them immediately payable (ii) to modify the payment terms hereunder; and/or (iii) to require that Buyer/Buyer Affiliates pay in advance for shipments hereunder."
+  ]
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "NOTWITHSTANDING THE ABOVE AND REGARDLESS OF THE CIRCUMSTANCES, SELLER'S TOTAL LIABILITY TO BUYER FOR ANY AND ALL CLAIMS, LOSSES OR DAMAGES ARISING OUT OF ANY CAUSE WHATSOEVER, WHETHER BASED IN CONTRACT, NEGLIGENCE OR OTHER TORT, STRICT LIABILITY, BREACH OF WARRANTY OR OTHERWISE, SHALL IN NO EVENT EXCEED THE PURCHASE PRICE OF PRODUCT IN RESPECT TO WHICH SUCH CAUSE AROSE.",
+   "Any cause of action that Buyer may have against Seller and which may arise in connection with the transaction(s) specified herein must be commenced within two (2) years after the cause of action has accrued.",
+   "EM's maximum liability for all claims for any reason is the sales price of the product involved and EM shall not be liable for indirect or consequential damage."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "IF BUYER FAILS TO DISSEMINATE SUCH WARNINGS AND INFORMATION, BUYER AGREES TO DEFEND AND INDEMNIFY SELLER AGAINST ANY AND ALL LIABILITY ARISING OUT OF OR IN ANY WAY CONNECTED WITH SUCH FAILURE, INCLUDING BUT NOT LIMITED TO LIABILITY FOR INJURY, SICKNESS, DEATH AND PROPERTY DAMAGE; PROVIDED, HOWEVER, THAT IF SELLER IN THIS INSTANCE HAS CONTRIBUTED TO SUCH LIABILITY, BUYER'S INDEMNITY TO SELLER SHALL BE REDUCED BY THE PROPORTION IN WHICH SELLER CONTRIBUTED TO SUCH LIABILITY.",
+   "BUYER ASSUMES FULL RESPONSIBILITY FOR USE AND CONDITION OF CARS, TRUCKS AND BARGES WHILE IN BUYER'S POSSESSION AND AGREES TO (1) COMPENSATE SELLER FOR LOSS OR DAMAGE TO SELLER'S PROPERTY AND (2) INDEMNIFY AND SAVE SELLER HARMLESS FROM ANY LOSS OR DAMAGE TO PROPERTY OTHER THAN SELLER'S AND FROM ANY INJURIES TO PERSONS RELATING IN ANY WAY TO THE USE OF SUCH CAR(S), TRUCK(S) AND BARGE(S) WHILE SUCH ARE IN BUYER'S POSSESSION.",
+   "Buyer shall indemnity and hold EM harmless in respect of all claims for which Buyer is liable."
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "On request of Buyer, Buyer is allowed to carry out on-site manufacturing and quality audits in manufacturing units where Products are produced. The frequency of such audits shall not exceed one audit per site within three years",
+   "Without prejudice to the foregoing, Buyer has the right to have a representative present at said determination, at his own cost."
+  ]
+ }
+}

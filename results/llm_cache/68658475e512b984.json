@@ -1,0 +1,58 @@
+{
+ "title": "EMERALDHEALTHTHERAPEUTICSINC_06_10_2020-EX-4.5-CONSULTING AGREEMENT - DR. GAETANO MORELLO N.D. INC.",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement will be governed by and construed inaccordance with the laws of British Columbia and the federal laws of Canada applicable in British Columbia, and the parties irrevocably submit to and accept generally and unconditionally the exclusive jurisdiction of the courts and appellate courts of British Columbia in that regard."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "This Agreement is not assignable by any party to the Agreement without the prior written consent of the other parties."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "The Company may terminate this Agreement and the engagement of the Contractor without Cause at any time on 30 days prior written notice. The date of termination will be the date specified in the written notice and must be a date, which is not earlier than the required notice period.",
+   "The Contractor may terminate this Agreement and his or her engagement for any reason at any time upon providing 30 days advance notice in writing to Emerald."
+  ]
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "All such remittances and other payments are entirely the responsibility of the Contractor and the Contractor hereby indemnifies and saves Emerald and its Board members and officers harmless from any liability of any kind whatsoever that they may incur as a result of the Contractor's failure to make such remittances or payments.",
+   "The Contractor will hold Emerald harmless from any and all claims and damages of any kind whatsoever that Emerald may suffer as a result of the Contractor breaching any of his or her obligations to such Prior Business in any regard.",
+   "All Confidential Information will, during the Term of this Agreement and for a period of five years thereafter, be held by the Contractor in a fiduciary capacity for Emerald, in the strictest confidence, and will be used by the Contractor solely for the benefit of Emerald, and will not be used by the Contractor, directly or indirectly, for any purpose other than for the benefit of Emerald, nor will the Contractor divulge or communicate, directly or indirectly, such verbally, in writing or otherwise to any party."
+  ]
+ },
+ "Non-Compete": {
+  "present": true,
+  "quotes": [
+   "The Contractor's performance of personal, business or charitable activities or service on any boards of any private or public companies, shall be deemed not to be preventing the Contractor from meeting his or her obligations to Emerald hereunder, so long as same are not directly competitive with the business of the Company."
+  ]
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "The parties may mutually agree to extend this Agreement in writing and all terms and conditions hereof shall remain in effect during any extension unless the parties agree otherwise."
+  ]
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "title": "WESTERN COPPER - NON-COMPETITION AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement will be governed exclusively by and construed in accordance with the laws of the Province of British Columbia, and the parties attorn to the exclusive jurisdiction of the Courts of British Columbia."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": false,
+  "quotes": []
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Non-Compete": {
+  "present": true,
+  "quotes": [
+   "Western Copper covenants and agrees with Glamis that, for a period of 2 years after the Effective Date, it will not, directly or indirectly, either individually or in partnership or jointly or in conjunction with any Person, which will include being a principal, agent, shareholder, or advisor of such Person or in any other manner whatsoever, (a) carry on or be engaged in Mining Activities, or (b) advise, lend money to, guarantee the debts or obligations of or permit its name to be used by any Person who carries on or is engaged in Mining Activities, in the Area of Non-Competition.",
+   "(B) It is an obligation under the Arrangement Agreement that Western Copper agree not to compete with Glamis in certain areas of Mexico and that Glamis grant Western Copper a right of first offer with respect to the proposed disposition by Glamis of mineral properties or legal interests therein located in Mexico that Glamis acquired under the Arrangement."
+  ]
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "title": "VAPOTHERM, INC. - Manufacturing and Supply Agreement",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement is governed by the laws of the State of New York without giving effect to principles of conflict of laws."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Neither party may assign any of its rights or obligations under this Agreement without the prior written consent of the other except that: (1) Vapotherm may assign this Agreement or transfer its rights and obligations under this Agreement to an Affiliate of Vapotherm or a successor to all or substantially all of its assets or business relating to this-Agreement, whether by sale, merger, operation of law, or otherwise."
+  ]
+ },
+ "Change Of Control": {
+  "present": true,
+  "quotes": [
+   "Notwithstanding anything to the contrary in this Agreement, Medica shall neither enter into an agreement to nor shall consummate (a) any Change of Control or (b) any sale of all or substantially all of its assets relating to the manufacture of the Cartridges unless (a) it provides Vapotherm written notice of any such proposed transaction, which notice shall include the specific terms and conditions of the proposed transaction, including the identify of the proposed acquirer, (b) Medica offers to enter into such transaction with Vapotherm on substantially the same terms and conditions, and (c) with [* * *] days of such notice, Vapotherm declines to accept such offer."
+  ]
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "The term of this Agreement is three years from and including the date of this Agreement (the \"Initial Term\"), with automatic renewal for additional successive one-year terms (each a \"Renewal Term\" and together wit the Initial Term, the \"Term\") unless no later than [* * *] days prior to the end of the Initial Term, or any Renewal Term either party notifies the other that it wishes to terminate this Agreement effective the end of the Initial Term or that Renewal Term, as applicable."
+  ]
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "Notwithstanding any other provision contained in this Agreement, each party's maximum aggregate liability to the other party for any and all causes whatsoever, and each party's remedy, regardless of the form of action, whether in contract or tort, including negligence, and whether or not pursuant to the indemnification provisions contained in Section 12 and whether or not such party is notified of the possibility of damage to the other party, shall be limited to $[* * *].",
+   "All rights and obligation decay after 2 (two) years from termination or expiration."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Non-Compete": {
+  "present": true,
+  "quotes": [
+   "It is understood and agreed that Medica shall be free and without restriction to develop, market, license, and sell products and technology based on Medica proprietary membrane with an intended use different from oxygen delivery humidification for patients."
+  ]
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "The term of this Agreement is three years from and including the date of this Agreement (the \"Initial Term\"), with automatic renewal for additional successive one-year terms (each a \"Renewal Term\" and together wit the Initial Term, the \"Term\") unless no later than [* * *] days prior to the end of the Initial Term, or any Renewal Term either party notifies the other that it wishes to terminate this Agreement effective the end of the Initial Term or that Renewal Term, as applicable."
+  ]
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "Medica shall at Vapotherm's request give Vapotherm and any designee of Vapotherm reasonable access to Medica's facilities, procedures, and books and records, including Medica's protocols, standard operating procedures (SOPs), equipment specifications, and manufacturing records, for purposes of (1) observing manufacturing, operations and (2) auditing and inspecting Medica's facilities for compliance with applicable Laws and the terms of this Agreement.",
+   "Medica shall permit up to two individuals selected by Vapotherm to attend any such inspections and shall provide Vapotherm with an accurate and reasonably complete description of any such inquiries, notifications, or inspections."
+  ]
+ }
+}

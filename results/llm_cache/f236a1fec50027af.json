@@ -1,0 +1,48 @@
+{
+ "title": "PRIMEENERGYRESOURCESCORP_04_02_2007-EX-10.28-COMPLETION AND LIQUIDITY MAINTENANCE AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement shad be deemed a contract made under and shall be construed in accordance with and governed by the laws ofthe State ofTexas and that actions arising out ofthis Agreement may be litigated in courts having situs in Harris County, Texas."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": false,
+  "quotes": []
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "As consideration for Guaranty entering into the Credit Agreement to provide such loans for the Development Project and to ensure Project Completion. Prime absolutely and unconditionally warrants to Guaranty to fund the payment to Offshore of all costs that exzeed the available commitments under the Credit Agreement, including interest, for Project Completion.",
+   "In the event Offshore is in Default under Section 7.1(f), (g), (h) and/or (i) ofthe Credit Agreement, then Prime absolutely and unconditionally warrants to Guaranty\" the assumption of all costs for Project Completion."
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

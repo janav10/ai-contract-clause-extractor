@@ -1,0 +1,62 @@
+{
+ "title": "ElPolloLocoHoldingsInc_20200306_10-K_EX-10.16_12041700_EX-10.16_Development Agreement",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement, after review by Developer and El Pollo Loco, was accepted in the state in which Franchisor's then-current headquarters (currently the State of California) is located and shall be governed by and construed in accordance with the laws of such state, except that the provisions in Section 20.1 covering competition following the expiration, termination or assignment of this Agreement shall be governed by the laws of the state in which the breach occurs."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Therefore, the rights, privileges and interests of Developer under this Agreement shall not be assigned, sold, transferred, leased, divided or encumbered, voluntarily or involuntarily, in whole or in part, by operation of law or otherwise without the prior written consent of El Pollo Loco, which consent may be given or withheld as El Pollo Loco's sole and absolute right.",
+   "This Agreement shall inure to the benefit of Franchisor and its successors and assigns, and is fully assignable by El Pollo Loco."
+  ]
+ },
+ "Change Of Control": {
+  "present": true,
+  "quotes": [
+   "For purposes of this Section, a sale of stock, or any membership or partnership interest in Developer, or a merger or other combination of Developer shall be considered a transfer of Developer's interest prohibited hereunder.",
+   "Any change, transfer or conveyance (\"Transfer\") in the ownership of Developer, which Transfer has not been approved in advance by Franchisor. Franchisor reserves the right to approve or disapprove any Transfer as its sole and absolute right."
+  ]
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall terminate immediately upon El Pollo Loco's receipt of Developer's notice to terminate. In such event, the Development Fee shall be forfeited to Franchisor in consideration of the rights granted in the Territory up to the time of termination."
+  ]
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "Developer shall indemnify and hold harmless the Franchisor (as defined above) from and against any and all Losses (as defined above), however caused, resulting directly or indirectly from or pertaining to or arising out of or in connection with Developer's activities under the Development Agreement, including any labor, any employee related claims whatsoever, including, without limitation any claims made by an employee of Developer resulting from the employee's training in a Franchisor operated facility or restaurant, and including Developer's failure for any reason to fully inform any third party of Developer's lack of authority to bind the Franchisor for any purpose.",
+   "Developer shall indemnify and save Franchisor harmless against any such claim and the cost of defending it arising directly or indirectly from or as a result of, or in connection with, Developer's actions pursuant to this Agreement."
+  ]
+ },
+ "Non-Compete": {
+  "present": true,
+  "quotes": [
+   "To further protect the El Pollo Loco\u00ae System while this Agreement is in effect, Developer and each officer, director, shareholder, member, manager, partner and other equity owner, as applicable, of Developer, if Developer is an entity, shall neither directly nor indirectly own, operate, control or any financial interest in any other business which would constitute a \"Competitive Business\" (as hereinafter defined) without the prior written consent of Franchisor; provided further, that Franchisor may, as its sole and absolute right, consent to the Developer's continued operation of any business already in existence and operating at the time of execution of this Agreement.",
+   "In addition, Developer covenants that, except as otherwise approved in writing by the Franchisor, Developer shall not, for a continuous, uninterrupted period commencing upon the expiration, termination or assignment of this Agreement, regardless of the cause for termination, and continuing for two (2) years thereafter, either directly or indirectly, for itself, or through or on behalf of, or in conjunction with any person, partnership, corporation or other entity, own, operate, control or have any financial interest in any Competitive Business which is located or has outlets or restaurant units within the Territory."
+  ]
+ },
+ "Exclusivity": {
+  "present": true,
+  "quotes": [
+   "Franchisor shall neither, without Developer's prior written consent: (i) grant development rights to anyone else with respect to the Territory or any part of the Territory; nor (ii) establish or franchise any person to establish an El Pollo Loco restaurant under the Marks and System at any location within the Territory.",
+   "Franchisor may terminate or modify any rights that Developer may have with respect to protected exclusive rights in the Territory, as granted under Section 1.1 above, effective ten (10) days after delivery of written notice thereof to Developer."
+  ]
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

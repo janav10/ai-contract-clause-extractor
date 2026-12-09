@@ -1,0 +1,59 @@
+{
+ "title": "BerkshireHillsBancorpInc_20120809_10-Q_EX-10.16_7708169_EX-10.16_Endorsement Agreement",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall be governed by and construed in accordance with the laws of the State of Connecticut."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Berkshire may not assign this Agreement, in whole or in part, without Auriemma's written consent.",
+   "The License Rights are exclusive to Berkshire and may not be assigned or in any way conveyed by Berkshire without Auriemma's express written consent, except in the event of a merger by Berkshire with another entity offering Banking Services."
+  ]
+ },
+ "Change Of Control": {
+  "present": true,
+  "quotes": [
+   "The License Rights are exclusive to Berkshire and may not be assigned or in any way conveyed by Berkshire without Auriemma's express written consent, except in the event of a merger by Berkshire with another entity offering Banking Services.",
+   "In the case of reorganization, merger, consolidation, or sale of all or substantially all of its assets, any attempt to assign this Agreement other than as permitted above will be null and void."
+  ]
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "Berkshire shall indemnify and hold Auriemma harmless from and against any and all claims, actions, suits, proceedings, losses, damages and expenses (including, without limitation, reasonable attorneys', consultants' and experts' fees) (collectively, \"Claims\") arising out of or relating to any inaccuracy or breach of Berkshire's representations, warranties, covenants or any claim or other cause of action arising out of or in connection with this Agreement, including actions based upon gross negligence of Berkshire under this Agreement, provided that Berkshire shall be given prompt notice of any such action or claim."
+  ]
+ },
+ "Non-Compete": {
+  "present": true,
+  "quotes": [
+   "Auriemma will not enter into any arrangement or agreement, which enables any Berkshire Competitor to be endorsed by Auriemma (whether by using the Auriemma Identification, Auriemma providing services similar to the Endorsement Services, or otherwise) during the Contract Period within the Contract Territory."
+  ]
+ },
+ "Exclusivity": {
+  "present": true,
+  "quotes": [
+   "Auriemma grants to Berkshire the exclusive right and license (the \"License Rights\") to use the Auriemma Identification during the Contract Period and throughout the Contract Territory solely in connection with the advertisement and promotion of Berkshire and the Financial Services;",
+   "The right to use the Auriemma Identification has not been previously granted nor will it be granted to anyone other than Berkshire for use during the Contract Period within the Contract Territory in connection with the advertisement, promotion and sale of products and services which are the same as or similar to any of the Financial Services;",
+   "Auriemma will not enter into any arrangement or agreement, which enables any Berkshire Competitor to be endorsed by Auriemma (whether by using the Auriemma Identification, Auriemma providing services similar to the Endorsement Services, or otherwise) during the Contract Period within the Contract Territory."
+  ]
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

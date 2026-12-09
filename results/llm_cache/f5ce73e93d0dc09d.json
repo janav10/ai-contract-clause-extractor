@@ -1,0 +1,64 @@
+{
+ "title": "IntegrityMediaInc_20010329_10-K405_EX-10.17_2373875_EX-10.17_Co-Branding Agreement",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement has been entered into in the State of Tennessee, and the validity, interpretation and legal effect of this Agreement will be governed by the laws of the State of Tennessee applicable to contracts entered into and performed entirely within the State of Tennessee."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Either party may, at its election, assign this Agreement or any of its rights or delegate any of its obligations hereunder, in whole or in part, to any person, firm or corporation owning or acquiring all or a substantial portion of its assets, to any person, firm or corporation that is related to it as an affiliate, subsidiary or otherwise, or to any person, firm or corporation into which or with it might merge or consolidate.",
+   "In the event of such an assignment by either party of its rights to an unrelated third party, the other party shall be given written notice, then in such event the other party may upon six-months (6-months) written notice terminate this Agreement."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "In the event of such an assignment by either party of its rights to an unrelated third party, the other party shall be given written notice, then in such event the other party may upon six-months (6-months) written notice terminate this Agreement."
+  ]
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "Provided the objecting party has made timely written objection, as aforesaid, such party may file an action regarding same within two (2) years and six (6) months after the applicable statement is rendered, after which time any such action will be deemed barred."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "Each party hereto agrees to indemnify the other party and save and hold the other harmless from any and all claims, causes of action, damages, liabilities, costs, losses, and expenses (including legal costs and attorneys' fees) arising out of or connected with any claim, demand or action which is inconsistent with any of the warranties, representations, covenants or agreements which the indemnifying party has made in this Agreement.",
+   "Integrity warrants that it has all rights to grant TL the right to use the Integrity Trademarks and will indemnify and hold TL harmless with respect thereto."
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": true,
+  "quotes": [
+   "TL will hold exclusive worldwide rights to promote and sell the product through the following distribution channels: Outgoing telemarketing, General Market retail, and General Market catalogs, and exclusive rights within the United States for Television Direct response.",
+   "Integrity will hold exclusive worldwide rights to promote and sell the product to/through the following distribution channels: Christian retail (CBA or Christian Booksellers Association markets), direct mail (including continuity sales, church sales, digital and e-commerce sales.)",
+   "Integrity will, upon receipt of approved purchase orders from TL, sell to TL in non-returnable box lot quantities, TL's requirements products rates calculated on the following basis (plus freight)."
+  ]
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "This agreement shall commence as of date first above written, and shall Continue through December 31, 2004 (\"the Term\"). Thereafter, the parties must mutually agree in writing to extend the term for additional periods of time."
+  ]
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "Either party, at its sole expense, upon at least thirty (30) days written notice (and not more than once in respect of any accounting period) will have the right to inspect the other party's books regarding the obligations hereunder for a period of two (2) years from the date on which any statement is rendered.",
+   "Such auditing party must make specific written objection within such two (2) year period."
+  ]
+ }
+}

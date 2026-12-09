@@ -1,0 +1,49 @@
+{
+ "title": "CHIPMOSTECHNOLOGIESBERMUDALTD_04_18_2016-EX-4.72-Strategic Alliance Agreement",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall be governed by, and construed in accordance with the laws of Taiwan."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Neither Party shall assign any rights or obligations provided herein without the prior written consent of the other Party."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "The Parties may negotiate for an extension of this Agreement six (6) months before the expiration of the Cooperation Period."
+  ]
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

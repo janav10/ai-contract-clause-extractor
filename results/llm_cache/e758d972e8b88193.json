@@ -1,0 +1,60 @@
+{
+ "title": "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "The validity, interpretation, construction and performance of this Agreement shall be governed in accordance with the laws of the State of New Jersey without giving effect to the principles of conflicts of laws of such state."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "This Agreement is not assignable by the Professional but is assignable by the Company to any affiliate or successor entity. Any attempted assignment by the Professional without the prior written consent of the Company shall be void.",
+   "The Options shall not be assigned, transferred or alienated by the Professional. Any attempt to assign, transfer or alienate the Options without the prior written consent of the Company shall be void."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "The Professional agrees to maintain at all times during the Term such insurance, including without limitation, health insurance, workers' compensation, automobile and general comprehensive liability coverage, as will protect and hold harmless the Company from any claims, losses, damages, costs, expenses or liability arising out of the Services performed under this Agreement.",
+   "Neither the Professional's grant of rights to the Company under this Agreement nor the Company's exercise of such rights will cause the infringement of any rights of third parties."
+  ]
+ },
+ "Non-Compete": {
+  "present": true,
+  "quotes": [
+   "To avoid any possibility of confusion of the public, trademark infringement or interference with the rights of the Company, the Professional agrees not to endorse, license or otherwise authorize the use of her name, likeness or image in connection with another company's golf clubs or golf-related clothing or equipment during the Term and for a period of two (2) years thereafter.",
+   "The Professional agrees to divest herself of any management or control interest that she currently has in any entity that is a competitor of the Company, and not to acquire any such interest during the Term."
+  ]
+ },
+ "Exclusivity": {
+  "present": true,
+  "quotes": [
+   "The Professional hereby grants to the Company an exclusive license to use her name, likeness, image and personal identification, singly or in any combination, in connection with the production, use, marketing and sale of a \"Kathy Whitworth\" signature line of women's golf clubs (the \"Products\"), as described more fully in Section 3 below.",
+   "The Professional agrees to use only the golf clubs and golf bags of the Company in any golf event, whether professional or social, during the Term."
+  ]
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "The term of this Agreement shall begin on January 1, 2000 and continue for an initial period of five (5) years unless earlier terminated in accordance with Section 7 hereof, and may be renewed under Section 8 hereof (the initial period plus any renewal period, the \"Term\").",
+   "The Company may renew this Agreement on the same terms and conditions for one (1) additional five year period that shall begin on January 1, 2005 and end on December 31, 2009, by providing a written notice of its intent to effect such renewal to the Professional by November 30, 2004."
+  ]
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

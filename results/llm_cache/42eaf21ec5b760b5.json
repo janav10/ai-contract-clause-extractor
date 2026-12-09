@@ -1,0 +1,53 @@
+{
+ "title": "PLAYAHOTELS_RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun)",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "Except to the extent governed by the Federal Arbitration Act or other federal law, this Agreement and all claims arising from the relationship between Hyatt (and/or any of its Affiliates) and Playa (and/or any of its Affiliates) under this Agreement will be governed by the laws of the State of Illinois (U.S.A.), without regard to its conflict of laws rules, except that any Illinois law or any other law regulating the offer or sale of franchises, business opportunities, or similar interests, or governing the relationship between a franchisor and a franchisee or any similar relationship, will not apply unless its jurisdictional requirements are met independently without reference to this Section 4.",
+   "All matters relating to arbitration will be governed by the Federal Arbitration Act (9 U.S.C. Sections 1 et seq.)."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall inure to the benefit of and bind the permitted assignees, successors and representatives of the Parties, except that no assignment, transfer, pledge, mortgage or lease by or through either Party in violation of the provisions of this Agreement shall vest any rights in the assignee, transferee, mortgagee, pledgee, or lessee, as the case may be."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "The arbitrator(s) may not award damages in excess of compensatory damages or otherwise in violation of the waiver in this Agreement.",
+   "In any action or proceeding between the Parties (including any arbitration proceeding) arising under or with respect to this Agreement or in any manner pertaining to the Hyatt All-Inclusive Resorts or to the relationship of the Parties under this Agreement, each Party hereby unconditionally and irrevocably waives and releases any right, power or privilege either may have to claim or receive from the other Party any punitive or exemplary damages, each Party acknowledging and agreeing that the remedies herein provided and other remedies at law or in equity will in all circumstances be adequate."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": true,
+  "quotes": [
+   "WHEREAS, Hyatt and Playa are parties to that certain Master Development Agreement dated as of August 9, 2013 (as amended, the \"Master Development Agreement\") under which Hyatt granted Playa the exclusive (to the extent set forth therein) right, provided that Playa met certain conditions, to develop all-inclusive resorts under either or both of the Hyatt Ziva\u00ae or Hyatt Zilara\u00ae brands and other aspects of the proprietary system owned by Hyatt or its affiliates (\"Hyatt All-Inclusive Resorts\") in the countries of Mexico, Costa Rica, the Dominican Republic, Jamaica and Panama, as their boundaries exist as of the Effective Date (the \"Market Area\"); and"
+  ]
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "title": "BizzingoInc_20120322_8-K_EX-10.17_7504499_EX-10.17_Endorsement Agreement",
+ "Governing Law": {
+  "present": false,
+  "quotes": []
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "ASSIGNABILITY. Neither party may assign this Agreement or the rights and obligations thereunder to any third party without the prior express written approval of the other party which shall not be unreasonably withheld."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "d. Theismann shall have the right to terminate this Agreement at any time upon thirty (30) days' written notice to Bizzingo, such termination to become effective at the conclusion of such 30-day period."
+  ]
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "e. Theismann agrees to defend, indemnify, and hold Bizzingo, and its officers, directors, agents, and employees, harmless against all costs, expenses, and losses (including reasonable attorney fees and costs) incurred through claims of third parties against Bizzingo based on a breach by Theismann of any representation and/or warranty made in this Agreement or with respect to any third-party claims for infringement involving the use of the Property by Bizzingo.",
+   "d. Bizzingo agrees to defend, indemnify, and hold Theismann harmless against all costs, expenses, and losses (including reasonable attorney fees and costs) incurred through claims of third parties against Theismann based on the manufacture or sale of the Network including, but not limited to, actions founded on network liability."
+  ]
+ },
+ "Non-Compete": {
+  "present": true,
+  "quotes": [
+   "Notwithstanding the foregoing, during the term and for a period of one (1) year thereafter, Theismann shall not use, permit the use of, or license to others the Property in connection with the advertisement, promotion, and sale of any network or Internet service, including but limited to all computer/video games, CD-ROMs, and/or interactive video of any form, except for a pre-existing license by Theismann.",
+   "a. Theismann represents and warrants that, except as otherwise disclosed herein, he has not granted nor will he grant during the Term and for a period of one (1) year thereafter to any other party any right, permission, or license to use the Property in connection with the advertisement, sale, or promotion of the Network or in connection with networks that are identical or substantially similar to the Network."
+  ]
+ },
+ "Exclusivity": {
+  "present": true,
+  "quotes": [
+   "Notwithstanding the foregoing, during the term and for a period of one (1) year thereafter, Theismann shall not use, permit the use of, or license to others the Property in connection with the advertisement, promotion, and sale of any network or Internet service, including but limited to all computer/video games, CD-ROMs, and/or interactive video of any form, except for a pre-existing license by Theismann.",
+   "a. Theismann represents and warrants that, except as otherwise disclosed herein, he has not granted nor will he grant during the Term and for a period of one (1) year thereafter to any other party any right, permission, or license to use the Property in connection with the advertisement, sale, or promotion of the Network or in connection with networks that are identical or substantially similar to the Network."
+  ]
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "provided however, that the Parties may extend the Term for an additional year period by entering into an written addendum of the Agreement extending such term."
+  ]
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "Theismann or his representatives, at his cost and expense, shall have the right, upon reasonable notice and during normal business hours, to inspect Bizzingo's books and records and all other documents and material in Bizzingo's possession or control with respect to the determination of Royalties payable hereunder.",
+   "Theismann shall have free and full access thereto for such purposes and may make copies thereof."
+  ]
+ }
+}

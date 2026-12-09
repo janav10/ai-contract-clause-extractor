@@ -1,0 +1,60 @@
+{
+ "title": "KENTUCKYUTILITIESCO_03_25_2003-EX-10.65-TRANSPORTATION AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "15.1 THE INTERPRETATION AND PERFORMANCE OF THIS CONTRACT SHALL BE IN ACCORDANCE WITH AND CONTROLLED BY THE LAWS OF THE STATE OF TEXAS, WITHOUT REGARD TO THE DOCTRINES GOVERNING CHOICE OF LAW."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Either Party may assign or pledge this Agreement and all rights and obligations hereunder under the provisions of any mortgage, deed of trust, indenture, or other instrument which it has executed or may execute hereafter as security for indebtedness.",
+   "Either Party may, without relieving itself of its obligation under this Agreement, assignment any of its rights hereunder to a company with which it is affiliated.",
+   "Otherwise, Shipper shall not assign this Agreement or any of its rights hereunder, except in accord with Article III, Section 11 of the General Terms and Conditions of Transporter's FERC Gas Tariff."
+  ]
+ },
+ "Change Of Control": {
+  "present": true,
+  "quotes": [
+   "Any person which shall succeed by purchase, merger, or consolidation to the properties, substantially as an entirety, of either Party hereto shall be entitled to the rights and shall be subject to the obligations of its predecessor in interest under this Agreement."
+  ]
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "Shipper must notify Transporter on or before October 31, 2006 of its intent to terminate the attached service agreement. Such termination shall become effective as of November 1, 2007.",
+   "Notwithstanding the foregoing, if at any time Tennessee terminates the July 8, 2002, Negotiated Rate Agreement between Tennessee and Shipper for any reason, Shipper shall have the unilateral right to notify Tennessee of its intent to terminate this Agreement effective sixty days after the referenced Negotiated Rate Agreement terminates."
+  ]
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "Subject to the foregoing, any failure on Transporter's part to deliver the scheduled quantity at the Primary Delivery Point(s) described above shall entitle Shipper to the limited remedy specified in Rate Schedule FT-A, Section 7 - Failure of Transporter.",
+   "All Parties hereto shall cooperate to obtain or continue all necessary approvals or authorizations, but no Party shall be liable to any other party for failure to obtain or continue such approvals or authorizations."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "(b) Shipper agrees to indemnify and hold Transporter harmless from all suits, actions, debts, accounts, damages, costs, losses and expenses (including reasonable attorneys fees) arising from or out of breach of any warranty by Shipper herein.",
+   "Shipper agrees to indemnify and hold Transporter harmless for refusal to transport gas hereunder in the event any upstream or downstream transporter fails to receive or deliver gas as contemplated by this Agreement."
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "title": "IMPCOTECHNOLOGIESINC_04_15_2003-EX-10.65-JOINT VENTURE AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "24.2 Governing Law: This Agreement shall be governed by and construed in accordance with the laws of India and the Delhi Courts shall have exclusive jurisdiction over any legal proceedings in respect of this Agreement. The Parties hereby stipulate irrevocably that they hereby submit to the exclusive jurisdiction of the above-referred courts and for such purpose hereby waive all and any challenges to the exclusive jurisdiction of the above referred courts."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Each party hereto agrees not to transfer, sell, pledge, mortgage or make other disposition (whether by way of fixed or floating charge) or encumbrance on its shares in the JVC except as otherwise provided in this Agreement and/or except by consent of the Parties to this Agreement and in the manner laid out in the M&A.",
+   "Any transfer of the shares of the JVC to a third party shall be subject to the full unconditional assumption in writing by such third party of all obligations of the Transferor as provided in Article 6.4.",
+   "Notwithstanding the restriction on transfer of shares stipulated hereinabove, IMPCO and MIL/MINDA may transfer any of its holdings in the JVC to an Affiliate, without requiring the consent of the other Parties, provided that, such an Affiliate shall also be bound by the provisions of this Agreement and shall execute a deed of adherence as mentioned above."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "12.1 Indemnification by IMPCO: IMPCO hereby indemnifies MIL/MINDA and the JVC and agree to defend, and hold each of them harmless from and against any and all liabilities, damages, losses, claims, costs and expenses (including attorneys fees) arising out of or resulting from any misrepresentation or breach of covenant by IMPCO or the non- performance of any obligation to be performed on the part of IMPCO under this Agreement.",
+   "12.2 Indemnification by MIL/MINDA: MIL/MINDA hereby jointly and severally indemnifies IMPCO and the JVC agree to defend and hold each of them harmless from and against any and all liabilities damages, losses, claims, costs and expenses (including attorney fees) arising out of or resulting from any misrepresentation or breach of covenant by MIL/MINDA or non performance of any obligations to be performed on the part of MIL/MINDA under this Agreement.",
+   "This remedy is in addition to any remedy for, and not in lieu of damages, directly or indirectly suffered by IMPCO and reasonable attorney's fees."
+  ]
+ },
+ "Non-Compete": {
+  "present": true,
+  "quotes": [
+   "IMPCO expressly agrees that during the existence of this Agreement, IMPCO shall not enter into any other Joint Venture Agreement or Marketing/Distribution Agreement, with any company or person(s) in the Territory with respect to the Products.",
+   "during the term of the Agreement, and thereafter for a period of five (5) years after the termination of the Agreement (such termination being termination by IMPCO due to default by MINDA/MIL), MIL/MINDA shall not, directly or indirectly, either alone or collectively or through any of its associates, affiliates, including subsidiaries or any entity owned or controlled by it enter into another joint venture agreement or marketing/distribution agreement with any company or persons in respect",
+   "of the marketing and sale of goods similar to the Products in the Territory. by using the Technical Know-How"
+  ]
+ },
+ "Exclusivity": {
+  "present": true,
+  "quotes": [
+   "IMPCO expressly agrees that during the existence of this Agreement, IMPCO shall not enter into any other Joint Venture Agreement or Marketing/Distribution Agreement, with any company or person(s) in the Territory with respect to the Products.",
+   "Such export shall be through IMPCO.",
+   "The Parties agree that any direct export of the Products would only be with the prior written consent of IMPCO."
+  ]
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "10.3 Availability of Business Records: During reasonable business hours IMPCO and MIL/MINDA will have the right to inspect, and make copies of any and all of the JVC 's business records, including but not limited to financial records, books, accounts and reports. In exercising such right IMPCO and MIL/MINDA will be reasonable.",
+   "10.4 Plant Inspection: During reasonable business hours IMPCO and MIL/MINDA will have the right to visit, enter and inspect each plant and other establishment at which the JVC manufactures and/or processes the Products. In exercising such right, the Parties will be reasonable."
+  ]
+ }
+}

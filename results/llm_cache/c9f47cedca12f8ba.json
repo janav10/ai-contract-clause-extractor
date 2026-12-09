@@ -1,0 +1,60 @@
+{
+ "title": "Columbia Laboratories, (Bermuda) Ltd. - AMEND NO. 2 TO MANUFACTURING AND SUPPLY AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Amendment and and any dispute or claim (including non-contractual disputes or claims) arising out of or in connection with it or its subject matter or formation shall be governed by and construed in accordance with the laws of England.",
+   "Each Party irrevocably agrees that the English courts shall have sole and exclusive jurisdiction to settle any dispute or claim (including non-contractual disputes or claims) arising out of or in connection with this Amendment or its subject matter or formation."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Neither party shall, without the prior written consent (not to be unreasonably withheld or delayed) of the other party having been obtained, assign or transfer this Agreement to any person or entity, in whole or in part (and any attempt to do so shall be void), provided that, each party may assign or transfer this Agreement without such consent to any Affiliate or to any successor by merger of such party, or upon a sale or other transfer of all or substantially all of such party's assets or business to which the subject matter of this Agreement pertains, provided that the acquirer of the business confirms to the Supplier in writing its agreement to be bound by all of the terms and conditions of this Agreement and that the assignor shall remain liable for the obligations hereunder.",
+   "Notwithstanding the foregoing, it shall not be deemed unreasonable for Columbia to withhold consent, to any proposed or attempted assignment (including by merger or sale) by Fleet to a party which is not an Affiliate, if Columbia is not reasonably satisfied that the assignee possesses the management, finances, personnel, capabilities and facilities to perform fully the obligations of Fleet hereunder."
+  ]
+ },
+ "Change Of Control": {
+  "present": true,
+  "quotes": [
+   "Columbia shall have the right to terminate this Agreement upon [***] notice to Fleet in the event:",
+   "(ii) a Change of Control Event with respect to Fleet occurs;"
+  ]
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "Fleet shall defend, indemnify and hold harmless Columbia, its Affiliates and their respective successors and permitted assigns (and the respective officers, directors, stockholders, partners and employees of each) from and against any and all losses liabilities, claims, actions, proceedings, damages and expenses (including, without limitation, reasonable attorneys' and professional fees and disbursements and expenses of litigation, arbitration or investigation) (\"Damages\") relating to or arising from (i) any breach by Fleet or its Affiliates of its representations, warranties, covenants, agreements or obligations under this Agreement, including without limitation, the failure of Fleet to timely deliver all Product ordered or the failure of the Product to meet the Fleet Warranty and/or Product Specifications or the failure of Fleet to manufacture or warehouse the Product in accordance with the Product Specifications and Applicable Law (including those relating to cGMP); and (ii) any claims of infringement or misappropriation with respect to the manufacture of the Product, except to the extent such claim of infringement relates to the use of the Intellectual Property; and (iii) any personal injury or property damage to the extent that the injury or damage is the direct result of a failure by Fleet or its Affiliates or subcontractors to manufacture, package, or label the Product in accordance with the Specifications, GMP or Applicable Law."
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "12.1 Term. Unless terminated earlier pursuant to Section 12.2 below, the initial term of this Agreement shall expire on 31 December 2024 (the \"Initial Term\") unless the Parties mutually agree in writing any extension to the Initial Term."
+  ]
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "Columbia QA, any other person appointed by Columbia, Columbia's customer, and/or any Regulatory Authority may conduct inspections and audits of Fleet's manufacturing facility, Columbia Equipment, quality control laboratories, and other quality systems relating to the manufacture and storage of the Product according to Columbia's reasonable procedures upon reasonable prior written notice, during normal business hours, provided, however, that Columbia QA, any other person appointed by Columbia and/or any Regulatory Authority may conduct a \"For Cause\" audit during normal business hours upon three (3) business days prior written notice to Fleet.",
+   "Columbia or any other person appointed by Columbia shall have the right, in connection with any such audit, to inspect and obtain copies of any records or other documents and materials associated with or related to the manufacture of the Product.",
+   "Fleet shall provide Columbia with access to all books and records necessary to verify any changes to the purchase price."
+  ]
+ }
+}

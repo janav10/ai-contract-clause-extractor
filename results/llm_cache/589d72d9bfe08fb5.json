@@ -1,0 +1,68 @@
+{
+ "title": "RitterPharmaceuticalsInc_20200313_S-4A_EX-10.54_12055220_EX-10.54_Development Agreement",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall be governed by, and construed and interpreted in accordance with, the laws of the State of Delaware, without reference to its conflicts of laws principles."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "The Agreement shall not be assigned and is not assignable or delegable by either Party without the written consent of the other, which consent shall not be unreasonably withheld; provided, that Sekisui and Qualigen each may assign this Agreement without the consent of the other to a successor in connection with the merger, consolidation or sale of such Party or of all or substantially all of its assets or the portion of its business to which this Agreement relates."
+  ]
+ },
+ "Change Of Control": {
+  "present": true,
+  "quotes": [
+   "Either Party may terminate this Agreement (i) immediately upon written notice in the event of the closing of a Sale Transaction; or (ii) immediately upon written notice if the other files a voluntary bankruptcy petition or makes a general assignment for the benefit of creditors or becomes subject to any order for relief or involuntary bankruptcy petition under any bankruptcy, liquidation, insolvency or similar law which is not dismissed within 60 days.",
+   "Sale Transaction shall mean (i) any transaction in which Qualigen, Qualigen's business or control of Qualigen is acquired, (ii) any license, sale, lease, transfer, or other disposition, in a single transaction or series of related transactions, of all or substantially all of Qualigen's assets other than in the ordinary course of business, (iii) any sale of a majority of the outstanding shares of capital stock of Qualigen, (iv) any sale or license of any rights to any Qualigen products, now or hereafter existing, other than in the ordinary course of business, (v) any liquidation or dissolution of Qualigen, (vi) any similar transaction resulting in a change of control of Qualigen, or (vii) any of the foregoing with respect to any now or hereafter existing subsidiary of Qualigen which holds, on a consolidated basis, all or substantially all of Qualigen's assets (i.e., of the assets of Qualigen and all its Affiliates considered together).",
+   "During the Term, Sekisui shall have a right of first refusal to match the terms of any arms length, bona fide proposed Sale Transaction with a Third Party (\"Sekisui's Right of First Refusal\")."
+  ]
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "Sekisui may terminate this Agreement upon prior written notice (i) in the event of any failure of Qualigen to meet a milestone set forth in the Development Plan (as it may be amended by the Parties from time to time), or (ii) at any other time upon ninety (90) days' prior written notice of impending termination."
+  ]
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "Qualigen shall indemnify, defend and hold harmless Sekisui and its directors, officers, employees, agents and representatives (collectively, the \"Sekisui Indemnitees\") from and against any and all Losses incurred in the investigation, defense and/ or settlement of any Claims: (a) related to bodily injury, death or property damage directly caused by any Product which has not been altered or modified (or added to or subtracted from) in any way, has been handled, stored, transported and used in accordance with Qualigen's guidelines and has not been used after its expiration date or subjected to abuse, mishandling or unusual physical, thermal, chemical or electrical stress; (b) arising out of the negligence or willful misconduct of Qualigen or its directors, officers, employees, agents or representatives; (c) arising out of a breach or violation by Qualigen of any applicable law or a material breach by Qualigen of any of its obligations under this Agreement, including any representations or warranties set forth herein; or (d) arising out of any claim that any of the manufacture, marketing, import, offer for sale, sale, or use of any Product infringes upon any patent, proprietary, or intellectual property right of any Third Party in the Territory; provided, however, that Qualigen shall have no liability or obligation to any Sekisui Indemnitee for any Claims or Losses to the extent that such Claims or Losses are primarily caused by a Sekisui Indemnitee's (or any other entity or person within the Sekisui corporate family's) breach of applicable law, breach of this Agreement, negligence or willful misconduct.",
+   "In the event of any breach of Sections 9.1 through 9.3, including without limitation, any actions by stockholders of Qualigen that result in a Sale Transaction without complying with Sections 9.1 through 9.3 above, or otherwise hinder the intent and purpose of the provisions of Sections 9.1 through 9.3 above, in addition to any other remedies available to Sekisui under the terms of this Agreement, including the right to specific performance and other equitable remedies, Sekisui shall be entitled to liquidated damages in the amount of three times any and all Financing Payments made to date.",
+   "The Party which disclosed Confidential Information of the other to any Third Party (or to any such Affiliate) shall be responsible and liable for any disclosure or use by such Third Party or Affiliate (or its disclosees) which would have violated this Agreement if committed by the Party itself."
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": true,
+  "quotes": [
+   "Qualigen hereby appoints Sekisui, and Sekisui accepts the appointment to act on an exclusive basis pursuant to the terms and conditions of this Agreement, as a distributor for the sale of the Products in the Territory.",
+   "Sekisui shall purchase the Products exclusively from Qualigen, and Qualigen shall supply the Products exclusively to Sekisui, in each case for the Territory.",
+   "Accordingly, Qualigen hereby agrees that during the Exclusivity Period, Qualigen shall not, directly or indirectly, through its affiliates, agents, stockholders, officers, directors or otherwise solicit, initiate, participate in discussions or negotiations or otherwise cooperate in any way with, or provide any information to any person, entity or group other than Sekisui concerning a Sale Transaction."
+  ]
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "The initial term of this Agreement shall commence on the Effective Date and shall continue for a period of five (5) years unless earlier terminated pursuant to Section 14 hereof (the \"Term\").",
+   "The initial term of this Agreement and any renewal term thereof shall be automatically extended at the end of the initial term and any renewal term thereof for an additional one (1) year period unless either Party notifies the other Party not less than six (6) months before the end of the then in effect term of its intent to terminate this Agreement."
+  ]
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "Upon reasonable written notice (and no more often than once every 150 days), the auditing Party shall have the right, during normal business hours, to audit the books and records maintained by the audited Party pursuant to this Agreement to ensure the accuracy of all reports and payments made hereunder.",
+   "Qualigen shall provide Sekisui with copies of any Product test records requested or Sekisui may audit Qualigen to review the Product test records.",
+   "As scheduled, Sekisui may perform an audit during reasonable business hours to confirm ongoing compliance with the Quality System Regulations and confirm adequate process controls."
+  ]
+ }
+}

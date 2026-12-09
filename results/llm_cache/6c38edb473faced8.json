@@ -1,0 +1,60 @@
+{
+ "title": "BIOPURECORP_06_30_1999-EX-10.13-AGENCY AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement and all related business transactions will be governed by the laws of the Commonwealth of Massachusetts (without reference to principles of conflicts or choice of law which would cause the application of the internal laws of any other jurisdiction)."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "This Agreement will be binding upon and inure to the benefit of the parties hereto and their respective successors and permitted assigns.",
+   "Neither party will not assign or otherwise transfer any of its rights or obligations under this Agreement without the express prior written consent of the other party."
+  ]
+ },
+ "Change Of Control": {
+  "present": true,
+  "quotes": [
+   "In the event of any material change in the organization, ownership, management or control of the business of the Agent, the Company may, at its option, terminate this Agreement upon giving written notice of termination to the Agent.",
+   "The Agent will promptly advise the Company in writing of any event described in this Paragraph 4.2(b)."
+  ]
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "Either party may, at its option, terminate this Agreement without cause, effective at any time after January 31, 1999, upon giving at least ninety (90) days prior written notice of such termination to the other party."
+  ]
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "Any claim for shortage in Product delivery must be made within ten (10) business days after the Customer's receipt of shipment.",
+   "In no event will the Company be liable for incidental or consequential damages.",
+   "In no event will either party be liable for special or consequential damages arising out of the breach or the termination of this Agreement."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "Subject to Subparagraph (c) below, the Agent will indemnify the Company (and its officers, directors, employees, agents and affiliates) and hold it (and them) harmless from and against all loss, damage, liability, cost or expense of any nature whatsoever, including, without limitation, any and all reasonable attorneys fees and court costs (together, a \"Loss\"), arising out of or in connection with (i) the inaccuracy or breach of any representation, warranty or obligation of the Agent hereunder and/or (ii) the activities of the Agent in connection with the promotion, sale or collection of payment of the Products in violation of this Agreement, law or any other duty or obligation of the Agent.",
+   "Except as may be required by law or as may be reasonably necessary to enforce rights hereunder, each party agrees that during the term of this Agreement and thereafter (a) it will use Confidential Information belonging to the other solely for the purpose(s) of this Agreement and (b) it will not disclose Confidential Information belonging to the other to any third party (other than its employees and/or consultants reasonably requiring such Confidential Information for purposes of this Agreement who are bound by obligations of nondisclosure and limited use at least as stringent as those contained herein) without the express prior written consent of the disclosing party."
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

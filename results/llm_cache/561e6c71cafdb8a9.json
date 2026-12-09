@@ -1,0 +1,55 @@
+{
+ "title": "INGEVITYCORP_05_16_2016-EX-10.5-INTELLECTUAL PROPERTY AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "The terms and conditions set forth in Section 10.2 (Governing Law) through Section 10.19 (Mutual Drafting) of the Separation Agreement are hereby incorporated into this Section 8 as if fully set forth herein."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "The foregoing license shall be transferable or sublicensable by Parent Group solely to a Permitted Party, and, subject to the restrictions herein, with any sale or transfer of a Parent business that utilizes the Licensed SpinCo IP.",
+   "Such license shall be transferrable subject to the foregoing restriction with any sale or transfer of a SpinCo business that utilizes such Intellectual Property, but, for the avoidance of doubt, such license shall not otherwise be sublicensable or transferable.",
+   "To the extent that the transfer or assignment of any SpinCo IP Asset or the assumption of any SpinCo IP Liability requires Approvals or Notifications, the Parties shall use their commercially reasonable efforts to obtain or make such Approvals or Notifications as soon as reasonably practicable;"
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "This Agreement may be terminated at any time prior to the Effective Time by Parent, in its sole and absolute discretion, without the approval or consent of any other Person, including SpinCo. After the Effective Time, this Agreement may not be terminated except by an agreement in writing signed by a duly authorized officer of each of the Parties."
+  ]
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "The rights and obligations of the Parties under Section 6.4 (Record Retention), Section 6.5 (Limitation of Liability), Section 6.6 (Other Agreements Providing for Exchange of Information), Section 6.7 (Production of Witnesses; Records; Cooperation), Section 6.8 (Privileged Matters), Section 6.9 (Confidentiality), and Section 6.10 (Protective Arrangements) of the Separation Agreement are hereby incorporated into this Section 5 as if fully set forth herein."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "Except as otherwise specifically set forth in this Agreement, to the fullest extent permitted by Law, SpinCo shall, and shall cause the other members of the SpinCo Group to, indemnify, defend and hold harmless the Parent Indemnitees from and against any and all Liabilities of the Parent Indemnitees relating to, arising out of or resulting from, directly or indirectly, (a) any SpinCo IP Liability, and (b) any failure of SpinCo, any other member of the SpinCo Group or any other Person to pay, perform or otherwise promptly discharge any SpinCo IP Liabilities in accordance with their terms, whether arising prior to, on or after the Effective Time."
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

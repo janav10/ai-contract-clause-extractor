@@ -1,0 +1,58 @@
+{
+ "title": "SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "Section 8.01 Governing Law. The construction, validity and performance of this Agreement shall be governed in all respects by the laws of Japan.",
+   "Section 8.02 Jurisdiction. (a) Any dispute, action or proceeding arising out of or in connection with this Agreement, including any question regarding its existence, validity, binding effect, breach, amendment or termination shall be subject to the exclusive jurisdiction of the Tokyo District Court.\n\n(b) Notwithstanding anything herein to the contrary, the Parties hereto acknowledge and irrevocably agree (i) that any dispute, action, or proceeding, whether in law or in equity, whether in contract or in tort or otherwise, involving the Lenders arising out of, or relating to, the transactions contemplated hereby, the Financing or the performance of services thereunder or related thereto shall be subject to the exclusive jurisdiction of any state or federal court sitting in the County of New York, Borough of Manhattan, New York, New York and any appellate court thereof and each Party hereto submits for itself and its property with respect to any such dispute, action or proceeding to the exclusive jurisdiction of such court, (ii) not to bring or permit any of their Affiliates to bring or support anyone else in bringing any such dispute, action or proceeding in any other court, (iii) to waive and hereby waive, to the fullest extent permitted by law, any objection which any of them may now or hereafter have to the laying of venue of, and the defense of an inconvenient forum to the maintenance of, any such dispute, action or proceeding in any such court, (iv) to waive and hereby waive any right to trial by jury in respect of any such dispute, action or proceeding, (v) that a final judgment in any such action shall be conclusive and may be enforced in other jurisdictions by suit on the judgment or in any other manner provided by law and (vi) that any such dispute, action or proceeding shall be governed by, and construed in accordance with, the laws of the State of New York, without regard to the conflicts of law rules of such State that would result in the application of the laws of any other jurisdiction."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Section 8.04 Assignment. No Party shall assign or transfer or purport to assign or transfer (whether by operation of Law or otherwise) any of its rights, interests or obligations hereunder without the prior written consent of the other Party; provided, that Acquiror may assign this Agreement and its rights and interests herein without any such consent as collateral to the Lenders in connection with the Financing."
+  ]
+ },
+ "Change Of Control": {
+  "present": true,
+  "quotes": [
+   "(c) Notice and Consent. Prior to Closing, the Company shall provide a written notice to, or use its commercially reasonable efforts to obtain a written consent from each counterparty to a Material Contract to which the Company is party, if such contract so requires the Company in connection with the consummation of the transactions contemplated hereby.",
+   "(ix) which requires the Company or any successor or acquiror of the Company to make any payment to another Person as a result of a change of control of the Company;"
+  ]
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "Section 5.04 Limitations. The Indemnifying Party's liability for all claims made under this Agreement shall be subject to the following limitations:"
+  ]
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "Notwithstanding the above provisions of this Section 5.04, the limitations provided in this Section 5.04 shall not apply to (i) any claim for fraud or intentional misrepresentation or (ii) any claim for breach of any agreement or covenant contained herein."
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "Section 4.05 Access. During the Restricted Period, upon reasonable advance notice to the Company, the Company shall: (a) provide Acquiror with reasonable access during normal business hours of the Company to the Company's employees, consultants and other personnel and assets and to all existing books, records, Tax Returns, work papers and other documents and information relating to the Company;",
+   "(b) promptly provide Acquiror copies of the existing books, records, Tax Returns, work papers and other documents and information relating to the Company, and with such additional financial, operating and other data and information regarding the Company, as Acquiror may reasonably request; provided, however, that any such access shall be conducted at Acquiror's expense, at a reasonable time, under the supervision of appropriate personnel of the Company and in such a manner as not to unreasonably interfere with the normal operation of the business of the Company."
+  ]
+ }
+}

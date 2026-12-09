@@ -1,0 +1,49 @@
+{
+ "title": "ScansourceInc_20190822_10-K_EX-10.39_11793959_EX-10.39_Distributor Agreement",
+ "Governing Law": {
+  "present": false,
+  "quotes": []
+ },
+ "Anti-Assignment": {
+  "present": false,
+  "quotes": []
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "The Term of the Agreement is hereby extended to January 20, 2012 unless sooner terminated as provided for in the Agreement.",
+   "The parties further agree that if Distributor places Purchase Orders after the expiration of the Agreement, and Cisco accepts such Purchase Orders, then any such Purchase Orders shall be governed by the terms and conditions of the Agreement; provided, however that acceptance by Cisco of any Purchase Order placed after the Agreement has expired will not be considered as an extension of the term of the Agreement nor a renewal thereof.",
+   "Notwithstanding Cisco's right to extend the term of the Agreement, each party acknowledges that the Agreement shall always be interpreted as being limited in duration to a definite term and that the other party has made no commitments whatsoever regarding the renewal of the Agreement beyond those expressly agreed in writing."
+  ]
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "Distributor's record-keeping obligations, set forth In the \"Audit\" provision herein, shall apply equally to Distributor's representations and warranties In this section, Cisco's audit rights, as set forth herein, and Distributor's compliance with the Applicable Laws;"
+  ]
+ }
+}

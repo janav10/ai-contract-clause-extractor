@@ -1,0 +1,54 @@
+{
+ "title": "CURAEGISTECHNOLOGIES,INC_05_26_2010-EX-1-CORPORATE SPONSORSHIP AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement is to be governed and construed according to the laws of the State of New York without regard to conflicts of law."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Neither party may assign its rights or powers under this Agreement without the express written consent of the other, which consent shall",
+   "Any attempt to assign without the other party's consent will be null and void and will afford the non-assigning party the right to immediately cancel and terminate this Agreement."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "Notwithstanding the above, Torvec may, in its sole discretion, cancel its participation in any of the above-referenced events by notifying Vendor of such cancellation not later than two weeks prior to the due date(s) for payment hereunder."
+  ]
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": true,
+  "quotes": [
+   "Vendor represents and warrants to Torvec the following: (i) it has the authority to enter into this Agreement and to perform hereunder in accordance with its provisions; (ii) no other person or entity has the right to be the exclusive automotive sponsor of the activities and the events set forth in this Agreement; and (iii) it will perform its obligations under this Agreement in compliance with all applicable laws, rules and regulations."
+  ]
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "The term of this Agreement (the \"Term\") shall commence on the Effective Date and conclude on October 31, 2010, unless renewed by agreement or sooner terminated in accordance with this Agreement."
+  ]
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

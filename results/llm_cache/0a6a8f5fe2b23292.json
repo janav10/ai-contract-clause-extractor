@@ -1,0 +1,56 @@
+{
+ "title": "GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.8_11951679_EX-10.8_Service Agreement",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall be governed by and construed in accordance with the laws of the State of Ohio, without reference to principles of conflicts of law."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Neither this Agreement nor any right or obligation hereunder may be assigned or otherwise transferred by either Party without the prior written consent of the other Party; provided, however, that each HOF Entity may, upon written notice to Constellation but without a requirement to obtain Constellation's consent, transfer, assign, convey, pledge or encumber, in whole or in part, any and all of its rights under this Agreement as security in connection with a loan transaction."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "Each of the HOF Entities or Constellation may terminate this Agreement at any time without liability if association with another Party could, in such Party's reasonable opinion, materially damage its reputation or image or in the event a Party breaches Section 3.3 hereof, which breach is not cured within sixty (60). days of receipt of notice of such breach.",
+   "Constellation may terminate this Agreement, effective as of December 31, 2023, in the event that (i) on or prior to December 1, 2022, Constellation shall have provided to the HOF Entities written notice of its election to terminate this Agreement pursuant to this Section 4.2(c) and (ii) during the period commencing on the date hereof and concluding on December 1, 2022, Constellation shall not have accrued (or been required to accrue in accordance with U.S. generally accepted accounting principles) an amount of New Business (as defined below) of not less than the amount of Sponsorship Fees actually paid by Constellation to the HOF Entities prior to December 1, 2022."
+  ]
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "Constellation agrees to defend, indemnify and hold harmless the HOF Entities and their respective shareholders, partners, officers, directors, employees, successors, assigns, representatives, servants and agents (collectively, the \"HOF Entity Indemnified Persons\") from and against, and Constellation waives any claim for contribution or indemnity against any HOF Entity Indemnified Person with respect to, any and all claims, suits, actions, claims, monetary damages, losses, liabilities, fines, fees, penalties, costs and expenses (\"Losses\"), and all reasonable attorneys' fees and expenses, including court costs and expert witness fees and costs, incurred in connection with Losses and/or enforcement of this Agreement (\"Indemnified Losses\") resulting from or arising out of (i) the use or display by the HOF Entities (or either of them) of Constellation's Marks or the Co-Branded Center for Excellence Logos (in each case, as permitted by this Agreement); (ii) the promotion, advertising, distribution and/or sale of any Products & Services by Constellation pursuant to any license granted by the HOF Entities (or either of them) herein; (iii) any breach by Constellation of its representations, warranties and/or obligations under this Agreement; or (iv) the subject matter, content or copy contained in any advertising material, promotional material, signage or intellectual property furnished by Constellation in accordance with this Agreement, including any and all claims for infringement of trademark rights, copyrights, testimonials, rights of publicity, or the rights to use names, likenesses, slogans, photographs or patents."
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": true,
+  "quotes": [
+   "Provided that Constellation is not then in breach of its obligations pursuant to this Agreement, including without limitation Section 2.1 hereof, and provided that Constellation has available for purchase a product or service which meets the needs of the HOF Entities at competitive market pricing, (a) neither of the HOF Entities shall purchase, at any time during the Term, any commodity electricity or gas from any person or entity other than Constellation and its affiliates and (b) in the event and to the extent mutually agreed by the Parties, neither of the HOF Entities shall grant or award to any company designated by Constellation (and mutually agreeable to the HOF Entities) any project which the Parties mutually agree shall not be granted or awarded to such company. Notwithstanding the foregoing, this Section 2.2 shall not be deemed to apply to agreements executed prior to the date of this Agreement between the HOF Entities and Johnson Controls, Inc. or any of its affiliates."
+  ]
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "In January of each calendar year Constellation shall allow, at the written request and expense of the HOF Entities, the HOF Entities the right to audit during normal business hours all relevant Constellation records related to New Business generated during the immediately preceding calendar year."
+  ]
+ }
+}

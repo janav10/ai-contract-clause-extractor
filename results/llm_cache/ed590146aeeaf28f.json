@@ -1,0 +1,69 @@
+{
+ "title": "AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall be construed in accordance with and governed by the laws of the State of South Dakota."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Neither party may assign this Agreement or subcontract its obligations under this Agreement to another party without the other party's prior, written consent executed by a duly authorized officer.",
+   "The parties agree that if said assignment is to a subsidiary or affiliate organization, said consent to assignment will not be unreasonably withheld."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "Without prejudice to Sections 16.3 and 16.4, the liability of the Airspan Parties, taken as a whole, for each event or series of connected events arising out of or in connection with this Agreement, any purchase order placed pursuant to this Agreement, or any other collateral contract, or from or in connection with the Equipment or Software or the use thereof, or the inability to use them either separately or in combination with other equipment or software, or from any other cause, whether caused by negligence, breach of contract, strict liability, breach of warranty, on grounds of failure of essential purpose, or otherwise, shall in no circumstance exceed the total amount payable by Distributor to Airspan under this Agreement for the provision of the Equipment or Software which gave rise to the loss or damage or in connection with which the loss or damage was incurred.",
+   "Airspan Parties, taken as a whole, shall be liable for physical damage to Distributor's property resulting from Airspan's negligence under or in connection with this Agreement up to a maximum aggregate amount of one million US Dollars (US$1,000,000)."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "Nothing in this Agreement shall exclude or in any way limit Airspan liability for death or personal injury caused by its negligence.",
+   "Airspan agrees to indemnify and hold Distributor harmless with respect to any suit, claim, or proceeding brought against Distributor by a third party alleging that Distributor's use of the Equipment or the Software, separately or in combination, as a whole or in part, constitutes an infringement of any patent or copyright or misuse of proprietary or trade secret information.",
+   "Save as provided for in Section 17 Distributor shall indemnify and hold harmless and defend the Airspan Parties from and against all claims, demands, actions, suits, proceedings, writs, judgments, orders and decrees brought, made or rendered against them or any of them and all damages, losses and expenses suffered or incurred by them or any of them howsoever arising out of or related to the breach by Distributor of any of the terms of this Agreement."
+  ]
+ },
+ "Non-Compete": {
+  "present": true,
+  "quotes": [
+   "During the term of this Agreement, and for a period of three (3) months following the expiration or termination of this Agreement, Distributor agrees that neither it nor any organization or entity controlled or directed by it will, without Airspan's prior, written consent, represent a manufacturer or supplier of products similar in design or performance to or which are of such a nature as to be competitive with any products contained in the Airspan Products, nor will Distributor market or otherwise promote the sale of such products.",
+   "During the term of this Agreement Distributor agrees that neither it nor any organization or entity controlled or directed by it will, without Airspan's prior, written consent, represent a manufacturer or supplier of products similar in design or performance to or which are of such a nature as to be competitive with any products contained in the Airspan Products.",
+   "Accordingly, during the performance of this Agreement and for three (3) months after termination of services under this Agreement, Distributor will not offer services to third parties which compete with the services provided by Airspan under this Agreement, or otherwise use the knowledge acquired from Airspan in order to compete with Airspan or its customers."
+  ]
+ },
+ "Exclusivity": {
+  "present": true,
+  "quotes": [
+   "Subject to the provisions of this Agreement, Airspan hereby appoints Distributor as an independent, exclusive distributor to assist Airspan in marketing the Airspan Products to customers in the Territory, and Distributor hereby accepts such appointment as of the Effective Date of this Agreement.",
+   "Distributor agrees not to actively seek to promote, rent, lease, sell, sublicense or authorize the rental, sale or sublicense of Airspan Products outside of the Territory [without the prior written approval of Airspan], but nothing in this Agreement shall prevent Distributor from renting, selling or sublicensing the Airspan Products to customers outside of the Territory in response to an unsolicited request from such customer.",
+   "Nothing contained in this Agreement is to be construed as a limitation or restriction upon Airspan in the sale or other disposition of any of its products to any person, firm, or corporation inside or outside of the Territory."
+  ]
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "After the Initial Term, the term of the Agreement may be extended by a further period of five (5) years by mutual written agreement by the parties in the form of an amendment to this Agreement.",
+   "If Distributor wishes to extend the term of the Agreement beyond the Initial Term, it  must notify Airspan in writing at least six (6) months prior to then end of the Initial Term.",
+   "However, nothing contained herein shall be interpreted as requiring either party to renew or extend this Agreement."
+  ]
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "For at least two (2) years after termination of this Agreement, Distributor will maintain its records, contracts, and accounts relating to distribution of Airspan Products, and will permit examination thereof by authorized representatives of Airspan at all reasonable times."
+  ]
+ }
+}

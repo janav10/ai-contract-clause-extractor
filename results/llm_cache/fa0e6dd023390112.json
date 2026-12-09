@@ -1,0 +1,64 @@
+{
+ "title": "HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement and the transactions contemplated herein shall be governed by, and construed in accordance with, the laws of the State of Delaware, USA and disputes, if not resolved by the Parties, will be settled by binding arbitration in and under the rules of arbitration in London, England."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Neither this Agreement nor any rights or obligations or licenses hereunder may be assigned, pledged, transferred or encumbered by either party without the express prior written approval of the other party, except that either HEMISPHERX or SCIEN may assign this Agreement to any successor by merger or sale of substantially all of its business or assets to which this Agreement pertains, without any such consent. Any assignment in violation hereof is void."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "HEMISPHERX will have the option at any time to buy out this Agreement. If exercised within the first two (2) years HEMISPHERX will pay SCIEN three (3) times the Product sales for the preceding 12 months. If exercised after year 3, HEMISPHERX will pay SCIEN two (2) times the Product sales for the preceding 12 months."
+  ]
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "Limitation of Liability. IN NO EVENT WILL EITHER PARTY BE LIABLE FOR ANY INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES RESULTING FROM THE LICENSE GRANTED PURSUANT TO THIS AGREEMENT OR THE USE OR COMMERCIAL DEVELOPMENT OF PRODUCT.",
+   "Survivability. The obligations set forth in this Section X. shall survive the termination of this Agreement for the legal periods of limitation provided by US law."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "Subject to the above WARRANTIES, HEMISPHERX shall indemnify and hold harmless SCIEN and its respective employees from any loss, damage or claim made by a third party in respect of (i) the death or personal injury arising from the manufacture or use of the Products in the Territory or (ii) infringement of third party intellectual property, if and to the extent such loss, damage or claim is caused by any act or omission of HEMISPHERX and is not attributable directly or indirectly to the breach of any of the material terms of this Agreement by SCIEN or by any wilful default or negligent act or omission of SCIEN, its employees or its agents.",
+   "Nothing in this Agreement shall exclude either party's liability for death or personal injury."
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": true,
+  "quotes": [
+   "Subject to the condition above, HEMISPHERX hereby grants SCIEN the exclusive license to sell, market, and distribute Product for use in the Field in the Territory for Direct Access/EAP and Regulatory Agency-Approved (RAA) purposes.",
+   "A. Subject to the terms and conditions of this Agreement, HEMISPHERX agrees to exclusively supply Product to SCIEN in the Territory with a minimum expiry of 6 months from the date of shipment."
+  ]
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "The Term will be 3 years from Effective Date with an automatic 2 year term extensions unless otherwise advised by one of the Parties."
+  ]
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "HEMISPHERX shall permit SCIEN or its agent, at SCIENs' expense, to conduct periodic audits of HEMISPHERX's Quality System and Manufacturing records relating to HEMISPHERX's performance under this Agreement. The audits shall be conducted upon reasonable advance notice during regular business hours at HEMISPHERX's principal office and in such a manner as not to unduly interfere with HEMISPHERX's operations.",
+   "HEMISPHERX may perform audits for initial qualification of SCIEN as well as periodic audits and \"for cause\" audits.",
+   "HEMISPHERX will be permitted to conduct periodic audits of the subcontractors to assure compliance to applicable GMP's, GLP's and federal regulations (CFR's)."
+  ]
+ }
+}

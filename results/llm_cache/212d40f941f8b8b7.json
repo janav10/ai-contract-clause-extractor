@@ -1,0 +1,62 @@
+{
+ "title": "ICORECONNECTINC_10_13_2010-EX-7.1-Strategic Alliance Agreement",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall be governed by the internal laws State of New York."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "The license granted hereunder is specific to the USA MCO and may not be assigned by any act of the USA MCO or by operation of law unless with the written consent of IMedicor."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "Both parties may terminate this Agreement upon ninety (\"90\") days written notice to the other party at the address stated in this Agreement as per section 3 above."
+  ]
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "Both parties will not have liability for any damages other than direct damages."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "Notwithstanding anything to the contrary herein, USA MCO shall indemnify, defend and hold harmless IMedicor, its officers, directors, shareholders, employees, parent and affiliate entities, agents and representatives, against all damages, claims, liabilities, losses and other expenses, including without limitation, reasonable attorney fees and costs, whether or not a lawsuit or other proceedings is filed, that in any way arise out of or related to: (a) any claim against IMedicor arising out of any breach of any covenants, warranties, representations and agreements made by USA MCO to any third party and/or (b) USA MCO's material breach of any provision of this Agreement; (c) the grossly negligent or willful acts or omissions of USA MCO; and/or (d) any claim by any party based on USA MCO's Products failing to operate and/or function in any manner so advertised by USA MCO and/or its agents.",
+   "(b) the right and remedy to require a person to account for and pay over to Discloser all compensation, profits, moneys, accruals, increments or other benefits (collectively the ''Benefits'') derived or received by Recipient as a result of any transactions constituting a breach of any of the Covenants, and Recipient hereby agrees to account for and pay over the Benefits to Discloser."
+  ]
+ },
+ "Non-Compete": {
+  "present": true,
+  "quotes": [
+   "USA MCO acknowledges that Discloser has over many years devoted substantial time, effort and resources to developing Discloser's trade secrets and its other confidential and proprietary information, as well as Discloser's relationships with USA MCOs, suppliers, employees and others doing business with Discloser; that such relationships, trade secrets and other information are vital to the successful conduct of Discloser' business in the future; that Discloser, in the furtherance of its business, is providing Recipient with the opportunity and support necessary to them to establish personal and professional relationships with USA MCOs, suppliers, employees and others having business relationships with Discloser and is affording Recipient access to Discloser' trade secrets and other confidential and proprietary information; that because of the opportunities and support so provided to Recipient and because of Recipient's access to Discloser' confidential information and trade secrets, Recipient would be in a unique position to divert business from Discloser and to commit irreparable damage to Discloser were Recipient to be allowed to compete with Discloser or to commit any of the other acts prohibited by this Section 9 of the Agreement; that the enforcement of the restrictive covenants against Recipient would not impose any undue burden upon Recipient; that none of the restrictive covenants is unreasonable as to period or geographic area; and that the ability to enforce the restrictive covenants against Recipient is a material inducement to the decision of Discloser to consummate this Agreement",
+   "Recipient hereby further agrees that it shall not use the Confidential Information of Recipient in the production and/or the providing of any products and/or services now or in anytime in the future."
+  ]
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall commence on the Effective Date of this Agreement and shall remain in effect for a period of 5 years (\"Initial Term\").",
+   "Thereafter, this Agreement shall be renewed automatically on a five (5) year basis, unless one party notifies the other of its desire to terminate this Agreement at least sixty 90 days prior to the expiration of the Initial Term or then current renewal term, as applicable, or unless a new Agreement is signed between the USA MCO and IMedicor which will then invalidate this Agreement."
+  ]
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "IMedicor will make its records available for audit purposes at any time by USA MCO during regular business hours at the headquarters of iMedicor."
+  ]
+ }
+}

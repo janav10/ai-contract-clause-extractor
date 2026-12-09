@@ -1,0 +1,67 @@
+{
+ "title": "GRANTIERRAENERGYINC_05_07_2012-EX-10.6-TRANSPORTATION CONTRACT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "27.1 The relation established in the Contract hereof is of commercial nature and therefore is governed by the regulations of Colombian private law.",
+   "30.1 This Manual is governed in all its parts by the applicable regulations of the Republic of Colombia."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "19.1 The SENDER shall not assign totally or partially the Contract hereof, without the previous written consent by ECOPETROL.",
+   "19.3 The assignment may be authorized by ECOPETROL, when the SENDER sufficiently demonstrates to ECOPETROL that:",
+   "19.4 ECOPETROL may assign the Contract without the authorization from the SENDER."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "14.2 The Parties agree that ECOPETROL may declare the termination in advance of the Contract at any time, without any indemnity in favor of the SENDER in the following events:",
+   "f) The procedure to be followed by ECOPETROL to terminate the Contract is: notify in writing with at least thirty (30) calendar days in advance to the SENDER its intention to terminate the Contract, indicating the causes for such decision and the effective date of  termination."
+  ]
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "Save the event of gross negligence or willful misconduct, pursuant to the provisions in this numeral 11.2, the responsibility of ECOPETROL under the Contract hereof under no circumstance shall exceed seventy five per cent (75%) of the value of the Crude lost or damaged by causes attributable to ECOPETROL.",
+   "Save the event of gross negligence or willful misconduct, if any claims arise by the SENDER such as the loss of profit, this shall not  exceed twenty five percent (25%) of the value that ECOPETROL is obliged to indemnify the SENDER under this numeral 11.2(d) of the  Contract hereof.",
+   "For claims regarding the quantity or quality of Hydrocarbons, these shall be presented in writing at the latest within fifteen (15) calendar days after the date of delivery or withdrawal of the Hydrocarbon or the date in which the report for the Volumetric Compensation for Quality is issued."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "The SENDER shall be liable for any damage caused to ECOPETROL for the default of its obligations under the Contract hereof and shall  be responsible for any damage derived from or as a consequence of the actions or omissions of the SENDER, its workers, subordinates, contractors and subcontractors, except in cases of (i) gross negligence or willful misconduct by ECOPETROL, or (ii) a force majeure or unforeseen circumstances.",
+   "The SENDER shall be liable for any damage caused to ECOPETROL in case of breaching the Contract hereto, or if through negligent actions or omissions, discloses or makes public any Confidential Information outside the terms set out herein in accordance with law.",
+   "The SENDER is obliged to protect, indemnify and hold ECOPETROL harmless and its parent, affiliates and subsidiaries, and the directors, employees, agents and representatives of ECOPETROL, and of its affiliates and subsidiaries against any loss, cost or damage to be caused or derived from or related with the execution of the Contract, except (i) by causes exclusively attributable to ECOPETROL or (ii) force majeure or unforeseen circumstances and acts of third parties."
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "3.2 The term of execution of the Service for the Contracted Capacity being the purpose of the Contract hereof may be extended by common agreement between the Parties by a document subscribed prior to the date of termination of the Contract, subject to the existence of Available Capacity in the Pipeline during the month of Operation in which the Service is to be provided."
+  ]
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "3.3.1 The Transporter shall administer the CVC process and the Senders may audit the process or request reviews thereto as long as the  Transporter is timely informed and a working plan is coordinated between the parties.",
+   "3.3.9 Senders are entitled to review the Transporter's calculations regarding the adjustments by CVC and the due application of this procedure.",
+   "13.3.5 At any time before starting any delivery or withdrawal and in intervals with a frequency not higher than two (2) times per month, the Sender may inspect, through an independent inspector, with previous approval from the Transporter, the accuracy of the results of the measurements and the samples taken to determine the quantity and quality of the Hydrocarbon."
+  ]
+ }
+}

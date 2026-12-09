@@ -1,0 +1,57 @@
+{
+ "title": "DRIVENDELIVERIES,INC_05_22_2020-EX-10.4-CONSULTING AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall be governed by the laws of the State of California, without regard to the conflicts of law provisions of any jurisdiction."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Except as may otherwise be provided in this Agreement, Consultant may not sell, assign or delegate any rights or obligations under this Agreement.",
+   "Notwithstanding anything to the contrary herein, Company may assign this Agreement without Consultant's consent."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "Either Party may terminate this Agreement, with or without cause, upon giving the other party thirty (30) days prior written notice of such termination pursuant to Section 12.7 of this Agreement."
+  ]
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "IN NO EVENT SHALL COMPANY'S AGGREGATE LIABILITY ARISING OUT OF OR IN CONNECTION WITH THIS AGREEMENT EXCEED THE AMOUNTS PAID BY COMPANY TO CONSULTANT UNDER THIS AGREEMENT FOR THE SERVICES, DELIVERABLES OR INVENTION GIVING RISE TO SUCH LIABILITY."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "Consultant agrees to indemnify and hold harmless the Company and its affiliates and subsidiaries and their respective directors, officers and employees from and against all taxes, losses, damages, liabilities, costs and expenses, including attorneys' fees and other legal expenses, arising directly or indirectly from or in connection with (i) any negligent, reckless or intentionally wrongful act of Consultant or Consultant's assistants, employees, contractors or agents, (ii) performance of the Services or any breach by the Consultant or Consultant's assistants, employees, contractors or agents of any of the covenants contained in this Agreement, (iii) any failure of Consultant to perform the Services in accordance with all applicable laws, rules and regulations, (iv) any violation or claimed violation of a third party's rights resulting in whole or in part from the Company's use of the Inventions or other deliverables of Consultant under this Agreement, or (v) any amounts Company is required to pay by any court or governmental authority in any country based on a finding that Consultant's employees or contractors engaged in the performance of the Services are employees of Company or the failure of Consultant to file documents with respect to such employees or contractors or to pay any tax or similar fee or assessment in any country.",
+   "Nothing in this Agreement shall be interpreted as prohibiting Company from obtaining any other remedies otherwise available to it for such breach or threatened breach, including the recovery of damages."
+  ]
+ },
+ "Non-Compete": {
+  "present": true,
+  "quotes": [
+   "4.2 Covenant Not to Compete. Consultant does not presently perform or intend to perform, during the term of this Agreement, consulting or other services for, or engage in or intend to engage in an employment relationship with, companies who businesses or proposed businesses in any way involve products or services which would be competitive with the Company's products or services, or those products or services proposed or in development by the Company during the term of this Agreement."
+  ]
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

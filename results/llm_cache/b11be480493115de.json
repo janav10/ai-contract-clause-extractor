@@ -1,0 +1,57 @@
+{
+ "title": "BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "Section 10.9 Governing Law. This Agreement shall be governed by, and construed and enforced in accordance with, the substantive laws of the State of Delaware, without regard to any conflicts of law provisions thereof that would result in the application of the laws of any other jurisdiction."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "This Agreement may not be assigned by either Party, except with the prior written consent of the other Party.",
+   "The foregoing licenses shall be assignable in whole or in part only (i) to any Affiliate or (ii) to the extent the licensee transfers to a Third Party all or substantially all of the assets of the business to which such Licensed SpinCo Intellectual Property or the Licensed RemainCo Intellectual Property, as applicable, relates."
+  ]
+ },
+ "Change Of Control": {
+  "present": true,
+  "quotes": [
+   "Notwithstanding the foregoing provisions of this Section 3.2, in no event shall any of the members of the RemainCo Group continue to use the SpinCo House Marks (whether in any of the materials referenced in the immediately preceding sentence or otherwise) following a Change of Control of RemainCo.",
+   "The foregoing right of first refusal shall cease in the event of a Change of Control of either RemainCo or SpinCo, provided, however, that the Parties will discuss the feasibility of future collaboration, specifically related to the contribution of nuclear related subject matter by RemainCo, in good faith in the event of a Change of Control."
+  ]
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Uncapped Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Non-Compete": {
+  "present": true,
+  "quotes": [
+   "RemainCo (i) shall not use or exploit the Licensed RemainCo Intellectual Property in the SpinCo Core Field and (ii) shall not, and shall not permit any member of the RemainCo Group to, license, provide or otherwise grant to any Third Party the right to use, exploit or access any Licensed RemainCo Intellectual Property in the SpinCo Core Field.",
+   "RemainCo shall have, and SpinCo hereby grants to RemainCo, an unlimited, non-exclusive, perpetual, irrevocable, royalty free, worldwide right and license to use the content contained in the Steam Book, including the current edition and any past edition and any future edition to which RemainCo makes a contribution, for any purpose, including, without limitation, to reproduce, publicly display, modify, make derivative works, distribute, publicly perform and distribute for RemainCo's internal business purposes, including in connection with customer related activities, provided, however, that RemainCo shall (i) not use any non-nuclear content contained in the Steam Book in connection with publishing or distributing a publication which competes with the Steam Book and (ii) provide attribution and accreditation using a copyright notice having the format required by law in connection with the use of any protectable expression of the non-nuclear content contained in the Steam Book."
+  ]
+ },
+ "Exclusivity": {
+  "present": true,
+  "quotes": [
+   "SpinCo and RemainCo acknowledge and agree that, as of the Distribution Date, SpinCo (i) owns all right, title and interest in and to the Copyright in all editions of the Steam Book throughout the world; (ii) shall have the exclusive right to publish and shall be solely responsible for all aspects of the publication of the Steam Book in all languages and in all media of expression now known or later developed, throughout the world, subject to the provisions of this Section 2.8; (iii) shall have the right to retain all proceeds derived from exploiting the Copyright of any edition of the Steam Book; and (iv) subject to Section 2.8(c), shall have the sole right to determine the content contained in all future editions of the Steam Book.",
+   "With respect to any Licensed RemainCo Intellectual Property to which RemainCo has granted SpinCo an exclusive license hereunder, as between RemainCo and SpinCo, RemainCo shall have the first right to initiate, prosecute and control any action or proceeding to restrain infringement or misappropriation of such Licensed RemainCo Intellectual Property in the SpinCo Core Field, and, for purposes of clarity, the sole and exclusive right to initiate, prosecute and control such proceedings in the RemainCo Core Field and in any field other than the SpinCo Core Field."
+  ]
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": false,
+  "quotes": []
+ }
+}

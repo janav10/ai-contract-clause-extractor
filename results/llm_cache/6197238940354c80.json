@@ -1,0 +1,59 @@
+{
+ "title": "OMINTO,INC_03_29_2004-EX-10-RESELLER AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "The laws of the State of Florida shall govern this Agreement, without reference to conflicts of law provisions."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Reseller may nat assign or otherwise transfer this Agreement without MediaNet Group Technologies's prior written consent except to a successor."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "Either party may terminate the Agreement on 60-days written notice during a renewed term.",
+   "The Reseller Agreement can be terminated at any time at the discretion of either party."
+  ]
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "IN NO EVENT SHALL EITHER PARTY BE LIABLE TO EACH OTHER OR ANY OTHER ENTITY FOR ANY SPECIAL, CONSEQUENTIAL, INCIDENTAL OR INDIRECT DAMAGES, HOWEVER CAUSED, ON ANY THEORY OF LIABILITY, AND NOTWITHSTANDING ANY FAILURE OF ESSENTIAL PURPOSE OF ANY LIMITED REMEDY."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "Reseller and MediaNet Group Technologies shall indemnify and hold harmless each other, and their respective directors, officers, employees, and agents, from and against all claims, losses, damages and expenses (including reasonable attorney's fees) resulting from the breach of any agreement, representation or warranty set forth herein;"
+  ]
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": true,
+  "quotes": [
+   "This Agreement shall renew for successive 1-year periods, after the initial 1 Year Term, if agreed by both parties in writing within 30 days of license expiration.",
+   "Either party may terminate the Agreement on 60-days written notice during a renewed term."
+  ]
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "MediaNet shall maintain books and records and shall provide for online confirmation of sales and payments. MediaNet shall permit Member Provider or its designees reasonable access during normal business hours and, upon request, to verify funds and payments due pursuant to this Agreement."
+  ]
+ }
+}

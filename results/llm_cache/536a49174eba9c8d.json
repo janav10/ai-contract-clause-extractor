@@ -1,0 +1,55 @@
+{
+ "title": "PROFOUNDMEDICALCORP_08_29_2019-EX-4.5-SUPPLY AGREEMENT",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "This Agreement (including any dispute hereunder) and the documents to be entered into pursuant to it, save as expressly otherwise provided therein, will be governed by and construed in accordance with the Laws of the Netherlands."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "This Agreement may not be assigned by either Party, in whole or in part, to any Third Party without the prior written consent of the other Party, except that either Party may assign this Agreement as a whole, and all of its rights and obligations hereunder, without the consent of the other Party, but upon written notice to the other Party (a) to an Affiliate, or (b) in case of a transfer of all, or substantially all, stock or assets of such Party or the relevant business activity through which such Party acts in this Agreement to a Third Party or to any partnership or other venture in which such business activity is to participate.",
+   "Except as provided above, without prior written consent of the other Party, any assignment or pledge of rights under this Agreement by a Party to a Third Party shall have no effect vis-\u00e0-vis such Third Party."
+  ]
+ },
+ "Change Of Control": {
+  "present": false,
+  "quotes": []
+ },
+ "Termination For Convenience": {
+  "present": true,
+  "quotes": [
+   "Customer, in its sole discretion, may terminate this Agreement, without cause, by providing six (6) months prior written notice to Philips."
+  ]
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "The limitations and exclusions set forth above in this clause 10 shall apply to the fullest extent permitted by applicable Law."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": false,
+  "quotes": []
+ },
+ "Non-Compete": {
+  "present": false,
+  "quotes": []
+ },
+ "Exclusivity": {
+  "present": false,
+  "quotes": []
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "Philips shall maintain, and provide Customer reasonable access to, all records, both during and after the termination or expiration of this Agreement, in accordance with the Quality Agreement.",
+   "Philips shall maintain, and provide Customer reasonable access to, accurate and complete production records with respect to the manufacture of the Product in accordance with the Quality Agreement."
+  ]
+ }
+}

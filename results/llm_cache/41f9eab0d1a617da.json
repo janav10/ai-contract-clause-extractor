@@ -1,0 +1,69 @@
+{
+ "title": "Monsanto Company - SECOND A_R EXCLUSIVE AGENCY AND MARKETING AGREEMENT ",
+ "Governing Law": {
+  "present": true,
+  "quotes": [
+   "The validity, interpretation and performance of this Agreement and any dispute connected with this Agreement will be governed by and determined in accordance with the statutory, regulatory and decisional law of the State of Delaware (exclusive of such state's choice of laws or conflicts of laws rules) and, to the extent applicable, the federal statutory, regulatory and decisional law of the United States."
+  ]
+ },
+ "Anti-Assignment": {
+  "present": true,
+  "quotes": [
+   "Except as set forth in this Section 11.8 or Section 2.3, and except for a Change of Control under Section 10.4(b)(7) that does not provide Monsanto termination rights under this Agreement, neither this Agreement nor any of the rights, interests, or obligations hereunder shall be transferred, delegated, or assigned by a party (by operation of law or otherwise) without the prior written consent of the other party.",
+   "For the avoidance of doubt, in no event shall this Agreement be transferred, delegated, or assigned by a party (by operation of law, Change of Control, or otherwise) to a third party unless the applicable portions of the License Agreement are also transferred to such third party. Any transfer or assignment not permitted by this Section 11.8 shall be null and void.",
+   "(9) except to the extent permitted herein, (i) the assignment of all, or substantially all, of the Agent's rights, or (ii) the delegation of all, or substantially all, of the Agent's obligations hereunder, in either instance without the prior written consent of Monsanto."
+  ]
+ },
+ "Change Of Control": {
+  "present": true,
+  "quotes": [
+   "(2) A Change of Control with respect to Monsanto or a Roundup Sale, in each case, by giving the Agent a notice of termination, such termination to be effective at the end of the fifth (5th) full Program Year after such notice is provided.",
+   "(7) the occurrence of a Change of Control of an SMG Target without the prior written consent of Monsanto, unless the Agent has determined in its reasonable commercial opinion that such acquiror can and will fully perform the duties and obligations of the Agent under this Agreement;",
+   "Notwithstanding the foregoing, Monsanto, or a subsequent successor, may assign the license for the Additional Roundup Products Formulation Data upon a Change of Control with respect to Monsanto or a Roundup Sale."
+  ]
+ },
+ "Termination For Convenience": {
+  "present": false,
+  "quotes": []
+ },
+ "Cap On Liability": {
+  "present": true,
+  "quotes": [
+   "In the case of termination by Monsanto upon any of the Events of Default specified in Sections 10.4(b) (6), (7) and (9), the remedies of Monsanto shall be limited to (i) termination of this Agreement and (ii) the recovery of reasonable and customary out-of-pocket expenses incurred by Monsanto in transferring the Agent's duties hereunder to a new agent; provided that in no case shall the amount of expenses recoverable under this provision exceed $20MM."
+  ]
+ },
+ "Uncapped Liability": {
+  "present": true,
+  "quotes": [
+   "Except as necessary for its performance under this Agreement, except as may be required by the federal securities laws or other applicable laws and except to the extent required under certain existing agreements to which Monsanto is a party (i.e., AHP Merger Agreement), neither party shall at any time or in any manner, either directly or indirectly, and neither party shall permit its employees to use, divulge, disclose or communicate to any person or entity any \"confidential information\" of the other party.",
+   "The Agent agrees to hold harmless, indemnify, and defend Monsanto from any and all claims, demands, damages, losses, liabilities, costs and expenses (including reasonable attorneys' fees) arising from (i) a breach of this warranty by the Agent and (ii) a claim of infringement of the Additional Roundup Products Trademarks as used by Monsanto pursuant to the Additional Roundup Trademarks Licenses, provided that such use is in accordance with the terms and conditions of the Additional Roundup Trademarks Licenses.",
+   "Each party hereto agrees to indemnify, defend and hold harmless the other party and its employees, officers, directors, agents and assigns from and against any and all loss (including reasonable attorneys' fees), damage, injury or liability, whether incurred as a party or non-party to any action or proceeding, that may arise out of any actual or threatened claim asserted or action brought by or on behalf of a third party for injury to or death of a person for loss of or damage to property, including employees and property of the indemnified party (\"Loss\"), to the extent resulting directly or indirectly from the indemnifying party's actual or alleged (i) breach of a duty, representation, or obligation of this Agreement, or (ii) negligence or willful misconduct in the performance of its obligations under this Agreement, except to the extent that such indemnification is void or otherwise unenforceable under applicable law in effect on or validly retroactive to the date of this Agreement."
+  ]
+ },
+ "Non-Compete": {
+  "present": true,
+  "quotes": [
+   "Except as provided for in Section 3.8, Monsanto covenants and agrees that for the Noncompetition Period, Monsanto will not, nor will it permit any Affiliate to, directly or indirectly, own, manage, operate or control, or participate in the ownership, management, operation or control of, or be connected with or have any interest in, as a shareholder, partner, creditor or otherwise, any \"Competitive Business.\"",
+   "The Agent covenants and agrees that during the Noncompetition Period, the Agent will not, nor will it permit any Affiliate to, directly or indirectly, own, manage, operate or control, or participate in the ownership, management, operation or control of, or be connected with or have any interest in, as a shareholder, partner, creditor or otherwise, any Competitive Business; provided, however, this Section 6.13(c) shall not apply to those actions of the Agent or any Affiliate (i) to the extent such actions are expressly contemplated by this Agreement, for such term of this Agreement; (ii) to the extent such actions relate to the products listed on Exhibit D hereto in the countries listed therein, the products that the Agent either owns, has contracted to purchase or entered into a letter of intent with respect to as of the Effective Date and such additional products as the parties may from time to time agree (the \"Permitted Products\"); (iii) to the extent that the Agent's interest in a Competitive Business, as a shareholder, partner, creditor or otherwise, is equal to or less than 5%; or (iv) to any separate agreement with Monsanto with respect to transgenic technology sharing."
+  ]
+ },
+ "Exclusivity": {
+  "present": true,
+  "quotes": [
+   "Subject to the terms and conditions hereof, Monsanto hereby appoints and agrees to use the Agent, and the Agent hereby agrees to serve, as Monsanto's exclusive agent in the Lawn and Garden Market, commencing on the Effective Date, to provide certain services in connection with Monsanto's marketing, sales, and distribution of Roundup Products to Customers. Except as otherwise provided in this Agreement, commencing on the Effective Date, Monsanto shall exclusively use the Agent for the performance of all of the services contemplated by this Agreement.",
+   "In no event shall Monsanto, directly or indirectly, commercialize any New Product for Lawn and Garden Use in the Included Markets without first offering such New Product to the Agent pursuant to the terms of this Section 6.10.",
+   "For a period of sixty (60) days from the last date of receipt by the Agent of the Roundup Sale Notice and any related Roundup Offering Materials as set forth in Section 10.6(a)(ii) (the \"Exclusive Roundup Sale Period\"), Monsanto agrees to negotiate in good faith with the Agent on an exclusive basis with respect to any potential Roundup Sale."
+  ]
+ },
+ "Renewal Term": {
+  "present": false,
+  "quotes": []
+ },
+ "Audit Rights": {
+  "present": true,
+  "quotes": [
+   "Monsanto shall have the right to periodically audit or have an independent accountant audit, on Monsanto's behalf, all the Roundup Records.",
+   "From time to time, as Monsanto or the Steering Committee may request, the Agent shall permit, upon reasonable request and during normal business hours, representatives of Monsanto or the Steering Committee to inspect, with regard to Roundup Products, the Agent's inventories, warehousing, and shipping procedures."
+  ]
+ }
+}
