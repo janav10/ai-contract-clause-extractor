@@ -68,7 +68,7 @@ Termination For Convenience        0.712              1.000             0.747   
                Audit Rights        0.909              0.971             0.900                   0.944
         ALL CLAUSES (micro)        0.873              0.974             0.821                   0.975
 
-![LLM F1](docs/images/f1_llm_anthropic.png)
+![LLM F1](docs/images/f1_llm_anthropic.jpg)
 
 The LLM beat the baseline on a few clauses, most clearly Change of Control, where its score rose from 0.667 to 0.836. It did worse on Uncapped Liability, dropping from 0.562 to 0.272, though it still found the right passage every time (location score of 1.000).
 
