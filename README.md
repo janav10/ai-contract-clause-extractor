@@ -55,7 +55,7 @@ The risk rules live in [`src/clausex/config.py`](src/clausex/config.py) and are 
 
 ### LLM extractor
 
-                    clause  baseline_f1  baseline_location  llm_anthropic_f1  llm_anthropic_location
+                clause  baseline_f1  baseline_location  llm_anthropic_f1  llm_anthropic_location
               Governing Law        0.988              0.976             0.988                   1.000
             Anti-Assignment        0.958              0.971             0.958                   0.986
           Change Of Control        0.667              0.929             0.836                   0.913
